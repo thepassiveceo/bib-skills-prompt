@@ -53,7 +53,7 @@ EVENING ISSUE STORY: the evening issue video's story is Muse using Synthesia to 
 
 EVENING CAPTURE LINK: the evening Muse & Synthesia issues use the Synthesia capture page behind TPM rotator 100804 ("Synthesia Capture", https://tpmr.com/i/100804) as the capture link in Blotato captions and the B (click-link) video. Replaces the old rotator 100620. The Synthesia capture page opts into the shared Systeme.io form and lands on /capture/thanks/ after opt-in. EVENING VIDEO KEYWORD: the evening video's comment keyword is SYNTHESIA (KW SYNTHESIA DM automation, Facebook 41202 + Instagram 41203), not BIB — the keyword follows the Synthesia capture link. SCOPE: blogs use the TPM rotator; rule 126 governs everything else (everything except blogs gets the go short link).
 
-CAPTURE LINK RULE: every issue's video captions carry that issue's own capture page short link (go.thepassive.ceo/<slug>) — never a TPM rotator.
+CAPTURE LINK RULE: every blog issue gets put behind a TPM rotator — a blog issue's video captions carry that issue's capture page behind the TPM rotator (rule 50), never a go short link. Every other issue's video captions carry that issue's own capture page short link (go.thepassive.ceo/<slug>) — never a TPM rotator. SCOPE: blogs use the TPM rotator; rule 126 governs everything else.
 
 COMMENT-DM IMAGE CHECK: comment-DM automation exists ONLY on Facebook and Instagram. The 'Comment SYSTEM' image (Image A) goes ONLY to FB/IG; Threads, X, and LinkedIn get Image B ('CLICK THE LINK IN THE CAPTION'). Before any image wave schedules, verify the attached image per platform by file/md5, never by the draft's caption alone.
 
