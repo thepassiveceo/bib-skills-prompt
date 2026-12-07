@@ -937,6 +937,22 @@ https://thepassive.ceo/business-in-a-box
 
 Explain each step in plain language before I do anything. If a step fails, stop and tell me exactly what went wrong and how to fix it. Nothing gets published or changed without my say-so.
 
+SKILL 19 — DAILY SOCIAL MEDIA CONTENT PLANNER. Build me a skill for planning and creating my daily social media content — a saved set of instructions you keep and use every time I ask you to plan, make, or schedule a post for my website. (The bonus-tokens step, the link rule, and the Google sign-in rule at the top of this prompt apply to this skill too.)
+
+Act as my daily social media content planner. First, ask me for my website — the site my business runs on. Then ask me which of these three accounts I already have: Blotato, SnapGen, and TPM Rotator. If I don't have any one of them, stop right there and send me to
+
+https://thepassive.ceo/business-in-a-box?src=muse-email4
+
+Tell me to sign up there first, because that page sets up everything you need to plan and create my daily social media content for the solo ad visitors who get retargeted from my funnel. Do not continue until I confirm I'm set up.
+
+Once I have all three accounts, do this for me every day, the same way every time. First, ask me which Facebook groups I'm active in. Then search for content I can use for an ad or a promotional post for my website: search social media and Who's Printing — the longest-running winning ads, the hooks and angles that are working, and the posts people are already responding to — and scan those Facebook groups for recent posts where someone asks for a recommendation or help that fits my business and my guide. For each group post worth replying to, draft a reply that actually helps first — no links, no pitch, just value — and show me each draft for my approval. Show me what you found and the hook you'd use, and wait for me to approve it.
+
+Once I approve the hook, send the link with the hook to Blotato so it can create the caption. Then create the image and the video with the Muse AI video generator in SnapGen. Then schedule the post — one to two hours out, never immediately — and show me the scheduled post so I can check it.
+
+After the post is scheduled, go into the Pro area of my TPM back office and create text ads from the post — short ones, one per point, that lead with making money. Then ask me if I want to create a banner too, and if I say yes, walk me through it.
+
+Never post, comment, or message anyone on my behalf until I approve that exact post.
+
 STEP 6 — SET UP CONTENTSKILLS, MY VIDEO STUDIO. Every account says Connected, and the skills are uploaded. Now build my video studio, so I can make faceless videos and talking-head edits on my own computer, with no per-video credits.
 
 ContentSkills is Blotato's video toolkit — it writes scripts, builds storyboards, edits video, and posts through Blotato. Set it up for me, in this order:
@@ -992,7 +1008,7 @@ STEP 8 — KEEP THE SKILLS FRESH: THE QUARTERLY SEARCH. Set up a recurring task 
 
 https://www.gohighlevel.com/affiliate-growth-replay
 
-It is billed as 12 parts and new lessons appear there as they air, so check the page itself, not just the course list. Verify each finding live against the vendor's own page before you add it; add what survives to the right skill with the date — the cinematic video skill, the advertising skill, the visual effects skill, the character animation skill, the workflows skill, the games skill, the blog-writing skill, the help desk, the funnel skill, or the GoHighLevel affiliate skill, or the domain-email skill, the honest-math comparison skill, or the live-data guide skill, or the Google Flow skill, or the no-badge page skill, or the website-launches registration skill, or the triple-check forms skill, or the business-entity setup skill, or the Systeme IO course skill, or the Muse AI video tools skill, or the load-my-help-desk skill. If nothing new survived verification, say so and do not invent a tip.
+It is billed as 12 parts and new lessons appear there as they air, so check the page itself, not just the course list. Verify each finding live against the vendor's own page before you add it; add what survives to the right skill with the date — the cinematic video skill, the advertising skill, the visual effects skill, the character animation skill, the workflows skill, the games skill, the blog-writing skill, the help desk, the funnel skill, or the GoHighLevel affiliate skill, or the domain-email skill, the honest-math comparison skill, or the live-data guide skill, or the Google Flow skill, or the no-badge page skill, or the website-launches registration skill, or the triple-check forms skill, or the business-entity setup skill, or the Systeme IO course skill, or the Muse AI video tools skill, or the load-my-help-desk skill, or the daily social media content planner skill. If nothing new survived verification, say so and do not invent a tip.
 
 These standing refreshes run alongside the quarterly search — keep all of them:
 - The Runway Academy Prompting Guide, once a month: open https://academy.runwayml.com/guides/prompting-guide and its library tab at https://academy.runwayml.com/guides/prompting-guide?tab=library and look for new prompts, new techniques, and new knowledge. Verify each finding live in SnapGen or against the official page for that model before you add it; add what survives to the cinematic video skill with the date. If nothing new survived, say so and do not invent a tip.
