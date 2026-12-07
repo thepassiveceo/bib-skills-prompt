@@ -723,7 +723,13 @@ SKILL 13 — REGISTER THE WEBSITE ON WEBSITE LAUNCHES. Build me a skill for gett
 
 - When my website is built and live, register it on Website Launches — a free site-listing directory — so customers can find it. Getting the site properly listed is how customers find you.
 - First check whether Website Launches already detected the site — it spots new sites when their SSL certificate goes live and lists them on its own. If it already has the site, claim the free listing instead of submitting a new one.
-- Write the listing with my launch copywriter prompt (Email 2 in the welcome emails): a site title under 60 characters, a one-sentence description, and five keywords. Make it sound like a real person wrote it, not a corporation.
+- Write the listing with my launch copywriter prompt: a site title under 60 characters, a one-sentence description, and five keywords. Make it sound like a real person wrote it, not a corporation.
+First, paste the link to your new website on its own line, with nothing else on that line.
+
+Act as my launch copywriter. I'm submitting that website to Website Launches, a free site-listing directory.
+
+My site helps regular people set up a free online business using AI — free assistant, free email system, free videos. Write me: 1) a site title under 60 characters, 2) a one-sentence description, 3) five keywords. Make it sound like a real person wrote it, not a corporation.
+
 - Then walk me through claiming the free listing and proving I own the domain, one step at a time — sign in with Google, confirm the listing is mine, and verify ownership the way the directory asks.
 - Skip paid upgrades. The free listing is enough — do not pay to "complete" the listing or buy any upsell.
 - The directory is here, on its own line:
