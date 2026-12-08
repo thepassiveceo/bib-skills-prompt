@@ -958,6 +958,163 @@ After the post is scheduled, go into the Pro area of my TPM back office and crea
 
 Never post, comment, or message anyone on my behalf until I approve that exact post.
 
+SKILL 21 — FIRST $10K AS A NO-CODE WEBSITE BUILDER — ERAN BUCAI PLAYBOOK.
+
+Source: Eran Bucai, "How to make your first $10,000 as a no-code website
+builder" (Systeme.io course, 4 lessons). ALL figures and stories below
+are Eran Bucai's AS TAUGHT, not my numbers. Never present any of
+them as my own results.
+
+WHY WEBSITE BUILDING: huge demand for competent builders (not just people
+who say they can build), a low learning curve with Canva + Systeme.io
+templates, and good active + passive income. No $10,000 coaching program
+is needed; implementation is what matters. Project fees are instant cash
+flow; affiliate income is a slow burn.
+
+1. LAND THE FIRST CLIENTS FREE — THEN CHARGE
+- Offer the first 1–3 builds FREE, for experience, confidence and
+  testimonials — not the fee. The first 3 testimonials/social proof are
+  worth more than the upfront fee.
+- The free-build pitch: build the site free if the client signs up for
+  Systeme.io's annual plan (about $200/year at recording; he quotes
+  $228/year in one lesson, $197/year in another) — you earn the affiliate
+  commission plus the experience.
+- Treat the first client as practice and do a great job even if it takes
+  50 unpaid hours; an average job won't work.
+- After the first 3, charge ($250–$500/site in his example) to reach
+  $10,000. His math: 1 referral/day for 3 years = $100,000/year passive
+  (his claim); 1 project/week at $800 = $3,600/month active; it took him
+  1 year to reach 100 paid Systeme.io referrals, about $10,000/year
+  passive (about $900/month).
+- Be transparent: say upfront you are new, this is your first project,
+  you're grateful and want feedback. Never pretend to be a guru, agency
+  or corporation.
+- Weekend launch action: Facebook Live announcing you'll build a website
+  for 1–3 people free; ask viewers to tag/share; then message past
+  Messenger contacts — don't pitch, just reconnect and ask if they know
+  anyone who needs a website. If 50 people say yes, talk to all of them,
+  pick the 1–3 shortest/simplest/fastest projects.
+- Get the first 3 by posting on your profile / LinkedIn / Twitter: "I
+  will build a free website for three people. Leave a comment if you want
+  a free website." Let comments accumulate without replying. Get on a call
+  to qualify, pick only 3, and pick the easiest/fastest projects.
+  Afterwards go back to the rest: "I've already built for others — would
+  you pay for it?" and have a sales conversation.
+
+2. FACEBOOK GROUPS — THE ONE GROWTH STRATEGY
+- The ONE strategy: get in front of other people's audiences — a blog,
+  YouTube, podcast, or (his choice) Facebook groups, where people with a
+  shared interest already congregate.
+- Join groups where your potential customers hang out, add value for
+  free, unconditionally, and never pitch — high-quality groups ban
+  self-promotion; pitch groups are unengaged and saturated.
+- Optimize your Facebook profile for the group (banner + profile, one
+  clear CTA, "DM to chat" is enough to start; one link, not 17).
+  Customize the group profile per niche only after the main profile is
+  optimized, and only for the key groups that produce customers.
+- "Hijack the comment section": give long, spaced-out, genuinely helpful
+  answers; tag the asker; end with a question ("was this helpful?");
+  reply again when they respond — more comments = more eyeballs from the
+  dozens/hundreds/thousands reading the thread. Never sell, promote, link
+  or DM-pitch in the group.
+
+3. THE 3 CLOSES
+- (1) Budget close — "Is there a specific budget you're trying to
+  accommodate for?" His first project: Shopify store, 20–30 hours, $200.
+  The referrer then brought a second client and split a $1,000 fee 50/50.
+- (2) Payment-plan close — "Would you like to do a payment plan?" Any
+  amount per month, totally flexible; e.g. quote $800, offer $100/month
+  for 8 months. He says only 2–3 people defaulted out of 50–100.
+- (3) Free-then-pay-what-you-want close — "I'll build it for free, and
+  you can pay me whatever you want at the end." A health expert he quoted
+  $500–$2,500 offered $1,500 and paid $500/month for 3 months; he notes
+  this is rare.
+- Selling is a required skill: "It doesn't matter how good you are as a
+  website builder, you're going to need to learn how to sell."
+
+4. TESTIMONIALS FUNNEL + SOCIAL-PROOF BANK
+- Testimonials sell for you. After every project, ask for a review on
+  your Facebook business page — script: "Would you mind leaving me a
+  review on my Facebook business page? Here's the link. Thank you."
+- Screenshot legitimate reviews onto your sales page — volume matters,
+  "there's no such thing as too many reviews." Do NOT use screenshots of
+  DMs/comments saying "thank you" as reviews — he calls those inflated
+  and says they destroy trust.
+- Build the bank everywhere: video reviews into a YouTube testimonial
+  playlist (embed it on your site); on Instagram, screenshot reviews to
+  Stories and save them in a "Reviews" highlight; Facebook, YouTube and
+  Instagram together.
+- The testimonials funnel: a landing page with all your testimonials plus
+  a CTA to work with you / book a call / Messenger, or an application
+  form into your CRM. Add an exit pop-up (he says most of his email
+  subscribers come from exit pop-ups) and a lead magnet on the same
+  funnel (e.g. a PDF "must-have pages of a high-converting website for
+  coaches"). Put a thank-you video on the thank-you page — video builds
+  the relationship.
+
+5. DONE-WITH-YOU LIVE BUILDS
+- Sell an hour of your time and build live on Zoom while the client
+  watches — screen-share, laser focus, no distractions. Clients learn,
+  see your speed (1 hour of your work vs. 10 hours of theirs), appreciate
+  the value, and ask for recordings (give them copies). Instant feedback
+  replaces the draft → email → tweak loop.
+- His pricing: started $50/hour (Dec 2020, 100 hours in 5 days =
+  $5,000); then $300/1 session, $500/2, $900/4, $1,500/8 (8-session
+  dropped); later $330/1, $550/2, $990/4. A session is about 1.5 hours,
+  max 4 sessions.
+- Flow: client brings as much content as possible; build together in
+  session 1 and see what's missing; they gather the missing pieces;
+  session 2 continues — like assembling a puzzle. Sessions are recorded
+  and clients rewatch them.
+- Note: the model depends on personality and speed — a high-end Shopify
+  designer charging $5,000–$20,000/project told him live builds would be
+  too stressful for her.
+
+6. PRICING BY VALUE + 50% MARGIN
+- Price by pages/scope and value, never by hours. Time spent is not
+  proportionate to value: 20 hours of low-value work isn't worth more
+  than a 1–3 hour result the client loves.
+- Compress time with templates — a first coach funnel took him 20 hours,
+  the next reusing that template took 3–4 hours, with identical client
+  value; don't charge for 4 hours, you're a business owner, not an
+  employee. A 10-minute job for you (custom domain, DNS settings) can
+  take a client 3 days — that's disproportionate value.
+- Keep at least 50% margin on outsourced work: $5,000 project — $1,000
+  copywriter, $500–$600 animated video, $250–$300 builder help, kept
+  $2,500–$3,000. He now won't touch a project under $2,000.
+- COMMISSION (not margin — different 50%): Eran teaches Systeme.io pays
+  50% (was 40%). Live check Dec 8, 2026: systeme.io's own
+  course-affiliate page still shows 50% lifetime on course sales; its
+  blog states 60% on its products/training, lifetime. My 40% is
+  my product commission (what I pay affiliates on my own courses) —
+  a different rate, never conflated.
+
+7. THE 6-STEP WEBSITE-BUILD FRAMEWORK
+- (1) Goal — leads, email subscribers, sales, or booking Zoom calls?
+  Extreme clarity determines everything.
+- (2) Page sequences — map the funnel like a real sales process
+  (supermarket: enter, fill cart, checkout, impulse items before paying):
+  where's the exit pop-up, where do people go after opt-in, what emails
+  trigger, what's next?
+- (3) Assets — copywriting, videos, lead-magnet PDF, calendar booking
+  (Systeme.io has no calendar — use an external tool), branding photos,
+  animations/graphics.
+- (4) Inspiration — ask the client to show you a website (any niche)
+  they want to model; you are not a mind reader, and your taste is not
+  theirs.
+- (5) Reverse-engineer — study that site's images, structure and layout
+  and translate it with your collected assets; reality-check the client
+  (they may want 200 blogs they don't have, or "step 17" when they're at
+  step 1) and use effort/time to set the budget, which often makes them
+  scale back.
+- (6) Build — customize it; model, don't copy.
+- Build your own first site in Systeme.io as practice — a list-building
+  funnel (squeeze page). Learning hack: recreate a website you like
+  exactly in Systeme.io — no creativity needed, just duplication.
+- Differentiators he stresses: honesty, transparency, high communication
+  (he says he never leaves a paying client unanswered for more than about
+  20 hours), over-delivery, and admitting what you don't know.
+
 STEP 6 — SET UP CONTENTSKILLS, MY VIDEO STUDIO. Every account says Connected, and the skills are uploaded. Now build my video studio, so I can make faceless videos and talking-head edits on my own computer, with no per-video credits.
 
 ContentSkills is Blotato's video toolkit — it writes scripts, builds storyboards, edits video, and posts through Blotato. Set it up for me, in this order:
