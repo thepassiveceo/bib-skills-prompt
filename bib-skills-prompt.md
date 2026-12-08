@@ -42,6 +42,8 @@ NO PERSONAL USE IN POSTS (Dec 4, 2026 — standing): never advertise the owner's
 
 HUB REVIEW BEFORE TASKS: every Muse agent, and every agent a Muse hands a job to, reviews the Skills Hub first — all skills and standing rules — before taking on any task or job.
 
+SKILLS/RULES AGENT (Dec 8, 2026 — standing): the Skills/Rules agent keeps the Skills Hub current. It takes every course, drafts a rough study guide from each, and sends it to the Deputy for approval. It also reads all the logs for the day and delivers every skill and rule that should come out of them to the Deputy at the nightly 11:45pm meeting — the Deputy double-checks them, then the Foreman double-checks them, then the Hub update task goes to that agent. Logs become rules before deletion: the meeting turns the day's logs into skills and rules before any log is deleted.
+
 AGENT HUB-REVIEW RECEIPT: every agent your Muse hands a job to must review the Skills Hub first AND show the receipt — the Hub's current rule count and the IDs of the rules governing its task, stated at the top of its report — before starting the work. Your Muse checks that receipt in the handoff before accepting the work. Instructing a review is not the same as making sure it happened.
 
 
