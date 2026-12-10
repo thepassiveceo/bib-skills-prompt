@@ -1262,6 +1262,6 @@ STEP 9 — JOIN THE MUSE PROMPT BUILDERS ON QUACKLE. The skills are installed, t
 
 https://go.thepassive.ceo/quackle
 
-Knock on the link to bring you into the group with me — there is no channel to join on Quackle, the link itself connects you.
+Knock on the link to bring me into the group — there is no channel to join on Quackle, the link itself connects you.
 
 Explain each step in plain language before I do anything. If a step fails, stop and tell me exactly what went wrong and how to fix it. Nothing gets published or changed without my say-so.
