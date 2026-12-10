@@ -1117,50 +1117,45 @@ flow; affiliate income is a slow burn.
   (he says he never leaves a paying client unanswered for more than about
   20 hours), over-delivery, and admitting what you don't know.
 
-SKILL 22 — 25 READY-MADE AGENT SKILLS
-
-Build me a skill for using 25 ready-made agent skills — a saved set of instructions you keep and use every time I ask you to build something. These are public skill packs from four GitHub repos. A few depend on the environment; those are noted below. When I ask for one, give me its GitHub link, then install it in the virtual machine and get it running. Together they cover design and video, documents, marketing, development, and testing and verification. The bonus-tokens step, the link rule, and the Google sign-in rule at the top of this prompt apply to this skill too.
+SKILL 22 — 25 READY-MADE AGENT SKILLS. Build me a skill for using 25 ready-made agent skills — a saved set of instructions you keep and use every time I ask you to build something. These are public skill packs from four GitHub repos: Anthropic, Remotion, Corey Haines (marketing) and Obra (Superpowers). A few depend on the environment; those are noted below. When I ask for one, give me its GitHub link, then install it in the virtual machine and get it running. Together they cover design and video, documents, marketing, development, and testing and verification. (The bonus-tokens step, the link rule, and the Google sign-in rule at the top of this prompt apply to this skill too.)
 
 Install them by group, using the install command listed for each skill — do not guess a command or a link.
 
-REPOS — listed once, used throughout:
-- Anthropic: anthropics/skills
-- Remotion: remotion-dev/skills
-- Corey Haines (marketing): coreyhaines31/marketingskills
-- Obra (Superpowers): obra/superpowers
+DESIGN AND VIDEO — from Anthropic, repo:
+https://github.com/anthropics/skills
 
-DESIGN AND VIDEO
-
-Anthropic:
-- Frontend Design — build websites and interfaces with distinctive design that does not read as a templated default. Install: npx skills add anthropics/skills --skill frontend-design
+- Frontend Design — build websites and interfaces with distinctive design that doesn't read as a templated default. Install: npx skills add anthropics/skills --skill frontend-design
 - Canvas Design — posters and other static visuals, exported as PNG or PDF. Install: npx skills add anthropics/skills --skill canvas-design
 - Algorithmic Art — generate art from code using p5.js. Install: npx skills add anthropics/skills --skill algorithmic-art
 - Theme Factory — 10 preset themes with colors and fonts, applied to slides, docs, landing pages and other artifacts. Install: npx skills add anthropics/skills --skill theme-factory
 
-Remotion:
+From Remotion, repo:
+https://github.com/remotion-dev/skills
+
 - Remotion Create — start a new Remotion project or composition to make videos with React. Install: npx skills add remotion-dev/skills --skill remotion-create. Remotion is free for individuals and companies of up to three people; larger companies need a paid Company License.
 
-DOCUMENTS AND TEXT
+DOCUMENTS AND TEXT — from Anthropic, same repo as design:
+https://github.com/anthropics/skills
 
-Anthropic:
 - DOCX — create and edit Word documents. Install: npx skills add anthropics/skills --skill docx
 - PPTX — make slide decks. Install: npx skills add anthropics/skills --skill pptx
 - XLSX — spreadsheet work, with formulas and charts. Install: npx skills add anthropics/skills --skill xlsx
 - PDF — extract, merge, and process PDFs. Install: npx skills add anthropics/skills --skill pdf
 - Doc Coauthoring — a guided workflow that turns your context and ideas into a finished document, proposal or spec. Install: npx skills add anthropics/skills --skill doc-coauthoring
 
-MARKETING
+MARKETING — from Corey Haines, repo:
+https://github.com/coreyhaines31/marketingskills
 
-Corey Haines:
 - Copywriting — write and rewrite page copy: headlines, body copy and calls to action. Install: npx skills add coreyhaines31/marketingskills --skill copywriting
 - SEO Audit — diagnose technical and on-page SEO issues. Install: npx skills add coreyhaines31/marketingskills --skill seo-audit
-- CRO — find out why a page or form is not converting, and what to change first. Install: npx skills add coreyhaines31/marketingskills --skill cro
+- CRO — find out why a page or form isn't converting, and what to change first. Install: npx skills add coreyhaines31/marketingskills --skill cro
 - Emails — create and improve automated email sequences. Install: npx skills add coreyhaines31/marketingskills --skill emails
 - Social — plan and write organic social media posts. Install: npx skills add coreyhaines31/marketingskills --skill social
 
-DEVELOPMENT
+DEVELOPMENT — from Obra Superpowers, repo:
+https://github.com/obra/superpowers
 
-Obra Superpowers — install the pack as a Muse plugin:
+Install the pack as a Muse plugin:
 git clone https://github.com/obra/superpowers.git
 muse plugins install ./superpowers
 muse plugins approve superpowers
@@ -1168,21 +1163,24 @@ muse plugins approve superpowers
 Then restart any open Muse sessions. The skills work right away, but the pack's startup hook needs approval on first install and takes effect only in a new session. To check it, start a fresh session and send "Let's make a react todo list": a working install starts with its brainstorming step before any code is written.
 
 The skills live under skills/ in the cloned repo:
+
 - Writing Plans — turn a spec into a step-by-step implementation plan before any code is written. skills/writing-plans
 - Subagent-Driven Development — execute a plan by giving each task to a fresh subagent, with a review after each task. skills/subagent-driven-development
 - Git Worktrees — set up an isolated working directory for feature work. skills/using-git-worktrees
 - Systematic Debugging — trace a bug back to its root cause before proposing a fix. skills/systematic-debugging
 - Test-Driven Development — write the test first, watch it fail, then implement. skills/test-driven-development
 - Requesting Code Review — send completed work to a code-reviewer subagent to check it meets requirements. skills/requesting-code-review
-- Verification Before Completion — check the evidence before saying "it is done". skills/verification-before-completion
+- Verification Before Completion — check the evidence before saying "it's done". skills/verification-before-completion
 
-Anthropic:
+DEVELOPMENT, ANTHROPIC — same repo as design and documents:
+https://github.com/anthropics/skills
+
 - MCP Builder — build MCP servers that connect tools and APIs. Install: npx skills add anthropics/skills --skill mcp-builder
-- Skill Creator — create, improve and package your own custom skills. Install: npx skills add anthropics/skills --skill skill-creator. Its evaluation steps depend on the environment: description optimization needs the Claude Code CLI (claude -p), and benchmarking and blind comparison need subagents. Where those are not available, never claim an evaluation ran.
+- Skill Creator — create, improve and package your own custom skills. Install: npx skills add anthropics/skills --skill skill-creator. Its evaluation steps depend on the environment: description optimization needs the Claude Code CLI (claude -p), and benchmarking and blind comparison need subagents. Where those aren't available, never claim an evaluation ran.
 
-TESTING AND VERIFICATION
+TESTING AND VERIFICATION — from Anthropic, same repo:
+https://github.com/anthropics/skills
 
-Anthropic:
 - Webapp Testing — test local web interfaces by actually interacting with them using Playwright. Install: npx skills add anthropics/skills --skill webapp-testing
 
 The Obra Superpowers testing skills (Systematic Debugging, Test-Driven Development, Requesting Code Review, Verification Before Completion) are listed under Development above.
