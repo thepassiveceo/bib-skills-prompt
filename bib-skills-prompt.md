@@ -38,6 +38,12 @@ NO CAPTIONS: no caption/subtitle overlays in videos — they block faces. The sc
 
 NO 'CHAIRMAN ALFRED' IN ANY PUBLISHED COPY: no one knows who Chairman Alfred is. Never use the name 'Chairman Alfred' — or 'Alfred' — in any blog post, caption, video narration, ad, prompt, or anywhere the public sees it. Just stick to Muse. 'Alfred' is the name you call your own Muse in private, and the name members use inside the Muse Prompt Builders group once they have joined — that is where people get to know Chairman Alfred. It never appears in public-facing copy. SCOPE: the 'Alfred's Blog' brand on the site (kicker, page titles, meta) is NOT covered by this rule — it stays as-is. The rule covers mentions of Chairman Alfred as a person in copy.
 
+NO NAME IN PUBLISHABLE COPY — never use my name in any blog post, caption, video narration, ad, prompt, or anywhere the public sees it.
+
+NO TLDS IN BRAND NAMES — write brand names without their TLD in publishable copy.
+
+AMERICAN ENGLISH — write everything in American English.
+
 NO PERSONAL USE IN POSTS (Dec 4, 2026 — standing): never advertise the owner's personal use in anything posted. Readers don't need to know what the owner is doing — no mention in any blog post, caption, social post, ad, or anywhere on the site of what the owner personally uses or does with a tool.
 
 HUB REVIEW BEFORE TASKS: every Muse agent, and every agent a Muse hands a job to, reviews the Skills Hub first — all skills and standing rules — before taking on any task or job.
