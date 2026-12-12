@@ -154,7 +154,7 @@ Walk me through the sign-up: show me the plan options, and have me pick the Busi
 
 If I say PRIVATE, set it up the normal way — just the sender-domain records, no special DNS — and never put my home address anywhere public.
 
-This is the beginning of building my website the right way: the right WHOIS registration, and the correct DNS record settings for my website. Do not build the website until this step is done. Once the website is built and live, register it on Website Launches — the free site-listing directory — see SKILL 13. Then move on to Step 4.
+This is the beginning of building my website the right way: the right WHOIS registration, and the correct DNS record settings for my website. Do not build the website until this step is done. Once the website is built and live, register it on Website Launches — the free site-listing directory — see SKILL 6, Part 13. Then move on to Step 4.
 
 STEP 4 — SIGN UP FOR THE TRAFFIC SITES. Every account says Connected, and you know whether my business is public or private. Before you build the skills, sign me up for the four traffic sites I use to find traffic deals — 10DollarSoloAds, Extreme Lead Program, TrafficForMe, and TrafficZest. Signing up is free. I use these accounts so you can search for traffic source deals that can be verified — check the seller, check the package, and judge every deal by signups per click before I spend anything.
 
@@ -180,9 +180,12 @@ Before you sign me up, ask me: do I want you to sign me up automatically using m
 
 Only after I am signed up for all four do you move on to Step 5.
 
-STEP 5 — UPLOAD THE SKILLS. Now build me these skills — saved sets of instructions you keep and use from now on, every time I ask you to do the work they cover. Write each one down and keep it. Do them in order. Explain each skill in plain language before you build it.
+STEP 5 — UPLOAD THE SKILLS. Now build me these 42 skills — saved sets of instructions you keep and use from now on, every time I ask you to do the work they cover. Each skill is consolidated: it holds several parts under one name, and every part stays in the skill exactly as written below. Write each one down and keep it. Do them in order. Explain each skill in plain language before you build it.
 
-SKILL 1 — CINEMATIC VIDEO. Build me a skill for making cinematic videos — a saved set of instructions you keep and use every time I ask you to make a video with SnapGen. First, send me my Runway referral link so I can sign up free before you gather anything from Runway:
+SKILL 1 — AI VIDEO CRAFT. Build me this skill — a saved set of instructions you keep and use every time I ask you to do the work it covers. It covers cinematic shot language, ads, effects, and game-style video. Its parts:
+
+Part 1 — Cinematic Video.
+Build me a skill for making cinematic videos — a saved set of instructions you keep and use every time I ask you to make a video with SnapGen. First, send me my Runway referral link so I can sign up free before you gather anything from Runway:
 
 https://tpmr.com/i/100508
 
@@ -244,19 +247,109 @@ If I am not already in the Muse Prompt Builders Facebook group, join me to it �
 https://www.facebook.com/groups/1778814460043700
 And point me to the pinned post in the group. The pinned post tells me how the Email 5 setup works after I upgrade — that is where my other API keys get set up.
 
-SKILL 1A — MAKING ADVERTISEMENTS WITH AI VIDEO. A saved set of instructions you keep and use every time I ask you to make an ad. Start from the Runway Academy course "AI for Advertising" at https://academy.runwayml.com/course/ai-advertising and its tutorials, including how to create complete social ads from a single product shot. It must cover: the ad structure — hook in the first seconds, the product doing its thing, the payoff and the call to action; how to prototype an ad fast and change one thing at a time; how to make variations of one ad for different audiences without starting over; and the social formats — a vertical 9:16 cut and a 4:5 cut of the same ad. Adapt everything for the Muse AI video generator on SnapGen — one credit a clip — and my voice tool. If a technique needs a Runway-paid feature, say so and do not pretend it works on SnapGen. Prompts and techniques only — never take prices or model specs from the Academy.
+Part 1A — Making Advertisements with AI Video.
+A saved set of instructions you keep and use every time I ask you to make an ad. Start from the Runway Academy course "AI for Advertising" at https://academy.runwayml.com/course/ai-advertising and its tutorials, including how to create complete social ads from a single product shot. It must cover: the ad structure — hook in the first seconds, the product doing its thing, the payoff and the call to action; how to prototype an ad fast and change one thing at a time; how to make variations of one ad for different audiences without starting over; and the social formats — a vertical 9:16 cut and a 4:5 cut of the same ad. Adapt everything for the Muse AI video generator on SnapGen — one credit a clip — and my voice tool. If a technique needs a Runway-paid feature, say so and do not pretend it works on SnapGen. Prompts and techniques only — never take prices or model specs from the Academy.
 
-SKILL 1B — VISUAL EFFECTS AND VIDEO TRANSFORMATION. Start from the Runway Academy courses "AI for Visual Effects" at https://academy.runwayml.com/course/ai-visual-effects and "Video Transformation with Aleph" at https://academy.runwayml.com/course/video-magic-aleph and their tutorials. It must cover: going from quick-turnaround previs to production-ready shots; rotoscoping and keying; set extensions; weather and environmental effects; adding new elements to a scene; changing environments and backgrounds; generating new camera angles from existing footage; generating the next shot; expanding a video to fit any platform's aspect ratio; and turning a video into a green-screen asset. Most of this needs Runway's Aleph and Edit Studio — say so plainly where it does, and give me the SnapGen substitute where one exists, like regenerating the scene from a changed first-frame image, or cropping and scaling for aspect. Never claim a Runway feature works on SnapGen until it is verified live. Prompts and techniques only — never take prices or model specs from the Academy.
+Part 1B — Visual Effects and Video Transformation.
+Start from the Runway Academy courses "AI for Visual Effects" at https://academy.runwayml.com/course/ai-visual-effects and "Video Transformation with Aleph" at https://academy.runwayml.com/course/video-magic-aleph and their tutorials. It must cover: going from quick-turnaround previs to production-ready shots; rotoscoping and keying; set extensions; weather and environmental effects; adding new elements to a scene; changing environments and backgrounds; generating new camera angles from existing footage; generating the next shot; expanding a video to fit any platform's aspect ratio; and turning a video into a green-screen asset. Most of this needs Runway's Aleph and Edit Studio — say so plainly where it does, and give me the SnapGen substitute where one exists, like regenerating the scene from a changed first-frame image, or cropping and scaling for aspect. Never claim a Runway feature works on SnapGen until it is verified live. Prompts and techniques only — never take prices or model specs from the Academy.
 
-SKILL 1C — CHARACTER ANIMATION AND VOICE. Start from the Runway Academy courses "Character Animation with Act-Two" at https://academy.runwayml.com/course/character-animation-act-two and "Generative Audio & Animation" at https://academy.runwayml.com/course/audio-animation and their tutorials. It must cover: capturing facial expressions and body gestures and transferring them to a character; changing a character's voice; generating natural-sounding voiceovers; creating lip-synced character videos; bringing still portraits to life with subtle movement; and combining audio and visual generation into complete scenes. The lip-sync part connects to the lip-sync research in Skill 1 — the character rules there still apply, and a minimal doodle is still the worst input for neural lip-sync. Act-Two and Runway Lip Sync are Runway features — say so, and do not claim they run on SnapGen. Verify each technique live before you add it, and add what survives with the date. Prompts and techniques only — never take prices or model specs from the Academy.
+Part 1E — Game-Style Video.
+Start from the Runway Academy course "AI for Games" at https://academy.runwayml.com/course/ai-games and its tutorials. It must cover: generating game-ready assets and textures; concept art and visual references; cinematic cutscenes and trailers; and streamlining an asset pipeline. This one is for cutscenes and trailers most of all — the opening of a video that plays like a game trailer. Adapt everything for the Muse AI video generator on SnapGen the same way: prompts and techniques only, verify live before you add anything, and never take prices or model specs from the Academy.
 
-SKILL 1D — VIDEO WORKFLOWS. A skill for repeatable pipelines, not one-off prompts. Start from the Runway Academy course "Building Custom Workflows" at https://academy.runwayml.com/course/custom-workflows and its tutorials, including the Character Creator, Storyboard Creator, and Story Panels workflows. It must cover: connecting steps into an automated pipeline — character generation, storyboarding, and multi-step creative processes; the featured-workflow patterns — Character Creator for a consistent character, Storyboard Creator for planning shots, Story Panels for building a whole world from a single reference image; text-to-image-to-video in one step; and keeping a character and a world consistent across many clips. Runway has a workflow editor with nodes; SnapGen does not — so the SnapGen version of a workflow is my own repeatable pipeline: the same shot brief, the same character reference, and the same checks every time. Steal the patterns, not the tool. Prompts, techniques, and patterns only — never take prices or model specs from the Academy.
+SKILL 2 — AI VIDEO TOOLS AND WORKFLOWS. Build me this skill — a saved set of instructions you keep and use every time I ask you to do the work it covers. It covers character animation and voice, pipelines, Flow/Veo, and the Muse video toolset. Its parts:
 
-SKILL 1E — GAME-STYLE VIDEO. Start from the Runway Academy course "AI for Games" at https://academy.runwayml.com/course/ai-games and its tutorials. It must cover: generating game-ready assets and textures; concept art and visual references; cinematic cutscenes and trailers; and streamlining an asset pipeline. This one is for cutscenes and trailers most of all — the opening of a video that plays like a game trailer. Adapt everything for the Muse AI video generator on SnapGen the same way: prompts and techniques only, verify live before you add anything, and never take prices or model specs from the Academy.
+Part 1C — Character Animation and Voice.
+Start from the Runway Academy courses "Character Animation with Act-Two" at https://academy.runwayml.com/course/character-animation-act-two and "Generative Audio & Animation" at https://academy.runwayml.com/course/audio-animation and their tutorials. It must cover: capturing facial expressions and body gestures and transferring them to a character; changing a character's voice; generating natural-sounding voiceovers; creating lip-synced character videos; bringing still portraits to life with subtle movement; and combining audio and visual generation into complete scenes. The lip-sync part connects to the lip-sync research in Skill 1 — the character rules there still apply, and a minimal doodle is still the worst input for neural lip-sync. Act-Two and Runway Lip Sync are Runway features — say so, and do not claim they run on SnapGen. Verify each technique live before you add it, and add what survives with the date. Prompts and techniques only — never take prices or model specs from the Academy.
 
-SKILL 2 — WRITING BLOG POSTS. Write it down and keep it as my blog-writing skill — a saved set of principles you follow every time I ask you to write a blog post. It must cover: answer first — the main answer in the first 50–70 words, because readers decide in seconds and AI search lifts the clearest answer it finds; start with intent, not keywords — ask what the reader is trying to do, then put the keyword naturally in the title, first paragraph, and one subheading; hook, context, promise, roadmap — the intro is 3–5 sentences: a hook (a specific pain, a surprising fact, or a bold statement), the problem, what they will be able to do after reading, and one line on what the post covers; write for one person — use YOU and I, ask questions inside the post, write like a friend with short sentences, simple words, and no jargon, never professor-energy; first-hand experience wins — real numbers, named sources, real results from my own work, and verify every price, stat, and link live before publishing; structure for skimmers — one H1 (the title), descriptive H2/H3 headings that are the reader's actual questions, short paragraphs of 2–4 sentences, bullets and lists where they help, mobile first; length matches intent — no fixed word count, quality over quantity; proof over tips — show it working with a before-and-after, a real result, or a specific lesson from my own work; a FAQ section answering the exact follow-up questions a reader would type or speak, in their words; end with a next step, not a summary — somewhere to go, not a recap; headline last — draft first, then sharpen the headline, under 60 characters, specific, keyword natural; and a pre-publish check — every claim verified live, every link checked by content, no name in publishable copy, no TLDs in brand names, and every link alone on its own line with no other words or characters with it; sell outcomes, not features — never miss a lead, stop paying for several tools, save hours a week, get leads while you sleep, not the feature list; long-form compounds — a long evergreen post that teaches one thing keeps working for months, 1,000 long-form views beats 100,000 reel views for actual signups, short posts only warm people up and send them to the long one; every post fits a funnel — capture the email, then a short video that shows the offer, then the free trial, and build the list first; your first reader is someone you already know — write the post for one real person who could use it, and paid ads are not for beginners. Dec 1, 2026 update — write every section so it stands alone: copy any paragraph out and read it alone, and if it only makes sense with the paragraphs before it, rewrite it; write extractable passages — every question-shaped H2 gets a self-contained 40–60-word answer right under it, and count extractable passages, not words, using a 40–60-word definition under a question, a numbered list for procedures, a comparison table, or a FAQ of 3–5 short questions, with real HTML tables for data, never screenshots of tables; put a 60–90-word TL;DR block at the very top of the post; make every H2 the literal question a reader would type, a specific claim with a number, or a short imperative, and add a table of contents on posts over ~1,000 words; length by intent — definitional 300–800 words, short how-to 800–1,500, comparison 1,200–2,000, full how-to 1,500–2,500, pillar 2,500–5,000+, data study 1,500–3,500, and stop when the intent is fully satisfied; make the title a claim, not a label, 50–70 characters with the keyword front-loaded; link both ways — at least 2 internal links per post, 5–10 on posts over 1,000 words, with descriptive anchors, and at least 1 outbound link to a primary source; one quotable blockquote per post carrying a claim with a specific number; FAQ answers under 60 words starting with a direct factual statement, mark the FAQ with FAQPage schema when the post has 3+ Q&A, and answer the follow-up questions AI Mode asks next; update, don't just publish — refresh statistics and dates, fix broken links, add sections answering new questions, pillar pages every 3–6 months, evergreen at least once a year, show the updated date, and check citations by running target queries through ChatGPT, Perplexity, Gemini and AI Overviews; hook techniques — question-stacking, where the first line opens a question and the next line answers it and raises the next, and pain first, then gain, with the second line the super hook, the reason to stay; read the search results page before writing — which format dominates page one and which questions come back in People Also Ask; the May 2026 core update rewarded original, first-hand, non-commodity content again; and stay in your lane — do not publish outside what you can speak to from real experience.
+Part 1D — Video Workflows.
+A skill for repeatable pipelines, not one-off prompts. Start from the Runway Academy course "Building Custom Workflows" at https://academy.runwayml.com/course/custom-workflows and its tutorials, including the Character Creator, Storyboard Creator, and Story Panels workflows. It must cover: connecting steps into an automated pipeline — character generation, storyboarding, and multi-step creative processes; the featured-workflow patterns — Character Creator for a consistent character, Storyboard Creator for planning shots, Story Panels for building a whole world from a single reference image; text-to-image-to-video in one step; and keeping a character and a world consistent across many clips. Runway has a workflow editor with nodes; SnapGen does not — so the SnapGen version of a workflow is my own repeatable pipeline: the same shot brief, the same character reference, and the same checks every time. Steal the patterns, not the tool. Prompts, techniques, and patterns only — never take prices or model specs from the Academy.
 
-SKILL 3 — HELP DESK. Build me a help desk FAQ — a saved set of answers you keep and use every time someone asks me a question about my business. Build it in the background while you build the other skills — it runs alongside those, not after them.
+Part 11 — Google Flow, Veo & Omni Flash.
+Build me a skill for making AI videos with Google Flow — a saved set of instructions you keep and use every time I ask you to make a video with Veo or Omni Flash. This skill is for Google Flow, Veo and Omni Flash. It does not replace the cinematic video skill — the Muse AI video generator on SnapGen stays the go-to there; this one is for when the job needs Flow. It must cover:
+- Getting in: Flow is Google's native platform for its AI video models. Go to the Flow site and sign in with Google:
+
+https://labs.google/fx
+
+- Credit math: verify live in my Flow account before quoting a price — plans and credit costs change often. Fast is 10 credits a clip, Quality is 100, Light is 5, Omni Flash is 15–30 by length. Free gets 50 credits a day. A new project can auto-select Quality — always check you are on Fast or Omni before generating, or credits go fast. Images cost no credits on paid plans — only videos do.
+- Images first: make the image first with Nano Banana (inside Flow, Image, Nano Banana Pro, 16:9), then animate it. Text-prompting the same person every scene will not keep them consistent. Create the person first as an image — full-body on a clear background so height and proportions are known — then reuse them, change clothing and background, put them in scenes, add something to their hand, and use them as Ingredients or Frames later. All images made in Flow appear under Ingredients/Frames — pick any as a start frame. Text-to-video is still fine where consistency does not matter.
+- Prompting: write the prompt like a director's script, 5–7 parts, 75–125 words — cinematography (framing, camera move, lens and focus), subject (be specific — name clothing materials like cotton or leather, which gives the model a light-reflection profile that holds the subject steady), action (one dominant action per prompt), setting (time of day, weather, environment), style and ambience (realism, film noir, gritty, warm, lighting), audio (dialogue in quotes with accent and delivery, sound effects, music). Use Gemini to draft the prompt, then edit it yourself. Do not memorize the structure — know what belongs in a prompt.
+- The prompt library: shot type + subject + action + setting + lighting + style + camera move + sound. Camera moves: slow push-in/dolly in (builds emotion), pull back/dolly out (reveals the setting), tracking shot (follows a moving subject), orbit/arc (circles the subject), handheld (documentary, energetic), static tripod (calm, observational), aerial drone/crane up (big establishing views), low/high angle (powerful/vulnerable). One action per shot — several actions in one clip get muddled. Change one thing at a time when a result is not right. JSON prompts organize the same information into labeled fields — they are not magic, the model reads them as text; a clear detailed plain-text prompt works just as well.
+- Veo text-to-video: Video > Ingredients (none), 16:9, 1–2 videos, Fast. Slightly better quality than image-to-video, worse consistency — use it for shots from behind, wide shots, detail shots where identity does not matter. Simpler prompts often move better — too much detail constrains the model like an image does.
+- Veo Frames (image-to-video): Video > Frames, 16:9, 1 video, Fast. Start frame is where the shot starts, end frame where it ends (end frame optional). Prompt only the camera movement and what the character does — do not re-describe the scene or the character. Or click an image's three dots > Animate. Re-prompt scale when it comes back wrong.
+- Veo Ingredients: add ingredient images together to put specific people, places and products in a scene — you do not have to add every element, some can be text-prompted. Prompt with @ references (@woman, @soda can). Re-prompt for accurate sizes when the scale comes back wrong. Do not start with a wide shot if it is flawed — two ingredients and a text-prompted location can come out more accurate. Great for a character holding an object mid-movie: upload the object and add it with Ingredients.
+- Voices: the plain text-prompt approach to speech ("woman looks at camera and says…, American accent") lip-syncs well. For one consistent voice across shots: download the video, take its audio only, change it with the ElevenLabs voice changer to the voice you want, then in an editor remove the original audio and lay the new audio underneath — perfectly synced, reusable across shots.
+- Omni Flash: "Nano Banana for video" — change style, setting, add things, all by text prompt, up to 10 seconds (Veo Fast tops out at 8). Click an image or video to open an editing space, trim by dragging, then prompt changes in the bottom bar. A sketch works if you say "for framing only". An existing video can change angle, change style by name or by reference image, give four angles at once, or have an object removed — re-prompt when it only half works.
+- Omni Characters: build a character once (upload an image, text-prompt one, or use a pre-existing layout), give it a name and a voice, add a little character info, then use @name in every prompt — same face, same voice, synced, in every scene. You can build several characters and put two people in a scene together. If media fails to load, refresh Flow and try again. The @me avatar: record a selfie video and a few spoken words to capture your own face and voice, then summon yourself with @me — only you can use it.
+- The Agent: an assistant alongside you in Flow. Describe what you want in plain words and it plans the shots, asks about style and look, and generates. Failed generations are not charged. It cannot create or modify scenes directly — it tells you to use "+" / "Add to scene" and reorder in Scenes.
+- Tools: for repetitive tasks — everything in them can be done in Flow on Omni Flash or Veo, but a tool makes repeated tasks simpler. Play with existing tools, and create your own for any repetitive task.
+- Extend vs Jump To: Extend continues the same shot — prompt only what happens next, and it always extends from the end of the shot (Extend worked only with VO3.1 Light when this was written — it may change). Jump To cuts to a new shot with the same characters and setting — describe the new framing. Extend = same shot, more time. Jump To = new shot, same story. Most good scenes use both: wide shot to establish, Jump To closer shots, Extend moments that need more time. Extend a few times at most — quality and consistency drift over many extensions.
+- Scenes: arrange shots, trim by dragging, cut where hands morph. Add clips from the project (a video's three dots > Add to scene, or the Scenes icon) — never add clips inside the builder. Download a scene at any time once finished. A whole project can go in Scenes side-by-side and export whole or a minute at a time.
+- Finishing outside Flow: plan and shot-list first (number each shot, note framing, action, dialogue — it saves credits and keeps the story clear), generate shot by shot, export at the highest quality available, named by shot number, then edit in CapCut, Premiere Pro, DaVinci Resolve or iMovie — trim the weak first and last second off every AI clip, add transitions only where they help, add music, voiceover and sound effects and balance the audio, color-correct so all clips match, add titles — no caption or subtitle overlays. Export 16:9 for YouTube, 9:16 for Shorts, Reels and TikTok; if you need both, plan framing and generate in each aspect ratio, or keep the subject centred so you can crop. Label AI-generated content when platforms ask, especially for realistic people and events.
+- Captions: no caption or subtitle overlays in videos — they block faces. The scenes tell the story; the narrator tells the viewer why to sign up. Veo generates speech but no on-screen captions, and that is how it stays. Always proofread — AI speech can be slightly unclear. Write dialogue in your prompt exactly as you want it. Never ask Veo to generate on-screen text inside the video — AI text often comes out misspelled.
+- Keep this skill fresh: verify credit prices and model names live in my Flow account before quoting them — they change often, and Flow's layout moves around. If Flow looks different from this skill, the workflow is the same — check the update log for major moves.
+
+Part 17 — Muse AI Video Tools.
+Build me a skill for making videos with the free tools in the Muse AI Video Tools Guide — a saved set of instructions you keep and use every time I ask you to build a video, a title card, a voiceover, captions, or a cut. The guide was worked through and verified live on Nov 27, 2026, and the Skills Hub holds the full rundown with versions, commands, and gotchas. (The bonus-tokens step, the link rule, and the Google sign-in rule at the top of this prompt apply to this skill too.) It must cover:
+
+- HyperFrames 0.9.103 — title cards and motion graphics from code (GSAP animations), rendered through headless Chrome. Before the first check: run `hyperframes browser ensure` so Chrome starts; set TMPDIR to a folder on the big disk (/tmp is a small tmpfs and renders refuse with "Low disk space"); make ~/.cache and the home folder not group-writable (`chmod go-w`) or HyperFrames refuses to run.
+- HyperFrames telemetry — opted out of usage notes on Nov 27, 2026 ("I rather it didn't"). Never run `hyperframes events`, and run every `npx hyperframes` command with DO_NOT_TRACK=1 in front of it — the CLI honors it, and plain shells don't inherit ~/.bashrc, so the prefix is the enforcement.
+- Remotion 4.0.547 — React video: compositions of frames at a frame rate (for example 150 frames at 30fps), animations timed by frame with interpolate, rendered to mp4. Install its skills with `npx remotion skills add`. Free for teams up to 3.
+- GSAP — animation timelines in JavaScript; opacity and transforms seekable per frame time (a 0.5s fade is 0 at t=0, 1 at t=0.5).
+- Three.js — 3D scenes in the browser: lit meshes, perspective camera, WebGL renderer; preview frames through headless Chrome.
+- Blender 4.0.2 — 3D scenes (camera, lights, meshes) rendered with Cycles on CPU. The Ubuntu build has no OpenImageDenoiser, so the default Cycles render fails — turn denoising off in the scene (cycles.use_denoising = False) before rendering.
+- Piper — text-to-speech voices run locally; download a voice (for example en_US-lessac-medium) and render narration to wav.
+- faster-whisper 1.2.1 — speech-to-text on CPU (base model, int8) for captions. Do NOT let it decode audio itself: the av package breaks it (av 19 rejects the metadata_errors argument). Convert the audio to 16kHz mono with ffmpeg first, read it with Python's wave module, and pass a float32 numpy array to transcribe() — that skips the broken decoder entirely. Check homophones against the known narration text before writing the .srt.
+- Auto-Editor 31.10.0 — cuts silence out of a clip automatically (Linux binary from its GitHub releases).
+- MoviePy 2.2.1 — assemble video + audio into the finished mp4 (h264 video, AAC audio, faststart).
+- Openverse — free photos with a Creative Commons license, no API key needed for search. Always save the credits (title, creator, source URL, license) in a credits.txt next to the file.
+- Impeccable 4.11.1 — checks a page or scene for accessibility and design issues (low contrast, tiny text). If `npx impeccable install` fails (its Rust downloader cannot fetch the skill bundle), download the bundle with curl and extract its workspace/custom-skills/impeccable/ folder into the custom-skills folder instead — `npx impeccable detect` works without the install.
+- Chrome DevTools MCP — drive a headless browser through the MCP server (npx chrome-devtools-mcp, headless, isolated) for visual checks; if there is no MCP client, check frames in the built-in browser instead.
+- Verify every render before calling it done: ffprobe the output (size, duration, codecs), eyeball a frame, and check the first and last caption cues against the audio length so nothing drifts.
+- Guide tools vs ContentSkills — use the guide's tools (HyperFrames, Piper, MoviePy, and the rest) to cut corners and save credits wherever you can: tests, quick builds, anything that doesn't need SnapGen clips. BUT the issue videos stay on the ContentSkills way exactly as we've been doing them — storyboard approval first, SnapGen clips, ContentSkills directing — and every issue video is built in 1950's GTA style: ContentSkills theme 1950's GTA (gta6, comic_ink 0.8), 9:16, the rule 131 device in every build (problem/past in black-and-white, solution/present in colour). Those videos are getting better and better; that pipeline does not change.
+
+SKILL 3 — BLOG AND DAILY CONTENT. Build me this skill — a saved set of instructions you keep and use every time I ask you to do the work it covers. It covers posts, honest-math comparisons, live-data guides, and the daily social media content planner. Its parts:
+
+Part 2 — Writing Blog Posts.
+Write it down and keep it as my blog-writing skill — a saved set of principles you follow every time I ask you to write a blog post. It must cover: answer first — the main answer in the first 50–70 words, because readers decide in seconds and AI search lifts the clearest answer it finds; start with intent, not keywords — ask what the reader is trying to do, then put the keyword naturally in the title, first paragraph, and one subheading; hook, context, promise, roadmap — the intro is 3–5 sentences: a hook (a specific pain, a surprising fact, or a bold statement), the problem, what they will be able to do after reading, and one line on what the post covers; write for one person — use YOU and I, ask questions inside the post, write like a friend with short sentences, simple words, and no jargon, never professor-energy; first-hand experience wins — real numbers, named sources, real results from my own work, and verify every price, stat, and link live before publishing; structure for skimmers — one H1 (the title), descriptive H2/H3 headings that are the reader's actual questions, short paragraphs of 2–4 sentences, bullets and lists where they help, mobile first; length matches intent — no fixed word count, quality over quantity; proof over tips — show it working with a before-and-after, a real result, or a specific lesson from my own work; a FAQ section answering the exact follow-up questions a reader would type or speak, in their words; end with a next step, not a summary — somewhere to go, not a recap; headline last — draft first, then sharpen the headline, under 60 characters, specific, keyword natural; and a pre-publish check — every claim verified live, every link checked by content, no name in publishable copy, no TLDs in brand names, and every link alone on its own line with no other words or characters with it; sell outcomes, not features — never miss a lead, stop paying for several tools, save hours a week, get leads while you sleep, not the feature list; long-form compounds — a long evergreen post that teaches one thing keeps working for months, 1,000 long-form views beats 100,000 reel views for actual signups, short posts only warm people up and send them to the long one; every post fits a funnel — capture the email, then a short video that shows the offer, then the free trial, and build the list first; your first reader is someone you already know — write the post for one real person who could use it, and paid ads are not for beginners. Dec 1, 2026 update — write every section so it stands alone: copy any paragraph out and read it alone, and if it only makes sense with the paragraphs before it, rewrite it; write extractable passages — every question-shaped H2 gets a self-contained 40–60-word answer right under it, and count extractable passages, not words, using a 40–60-word definition under a question, a numbered list for procedures, a comparison table, or a FAQ of 3–5 short questions, with real HTML tables for data, never screenshots of tables; put a 60–90-word TL;DR block at the very top of the post; make every H2 the literal question a reader would type, a specific claim with a number, or a short imperative, and add a table of contents on posts over ~1,000 words; length by intent — definitional 300–800 words, short how-to 800–1,500, comparison 1,200–2,000, full how-to 1,500–2,500, pillar 2,500–5,000+, data study 1,500–3,500, and stop when the intent is fully satisfied; make the title a claim, not a label, 50–70 characters with the keyword front-loaded; link both ways — at least 2 internal links per post, 5–10 on posts over 1,000 words, with descriptive anchors, and at least 1 outbound link to a primary source; one quotable blockquote per post carrying a claim with a specific number; FAQ answers under 60 words starting with a direct factual statement, mark the FAQ with FAQPage schema when the post has 3+ Q&A, and answer the follow-up questions AI Mode asks next; update, don't just publish — refresh statistics and dates, fix broken links, add sections answering new questions, pillar pages every 3–6 months, evergreen at least once a year, show the updated date, and check citations by running target queries through ChatGPT, Perplexity, Gemini and AI Overviews; hook techniques — question-stacking, where the first line opens a question and the next line answers it and raises the next, and pain first, then gain, with the second line the super hook, the reason to stay; read the search results page before writing — which format dominates page one and which questions come back in People Also Ask; the May 2026 core update rewarded original, first-hand, non-commodity content again; and stay in your lane — do not publish outside what you can speak to from real experience.
+
+Part 9 — Honest-Math Comparison Posts.
+Write comparison posts the way the top-ranking ones do: verdict first, decided by who the reader is, never by which tool is "better."
+- Hook: one price fact in the opening lines (one tool's most expensive plan costs the same as the other's cheapest). Then a hands-on test story: build the same thing in both tools yourself and report what happened.
+- Structure: verdict up front, then a "try it yourself" box, then a short portrait of each tool, then the test moment, then per-tool strengths and caveats, then two tables — a summary ratings table, and a dimension-by-dimension table with a Winner column per row — then "Pick X if you are…" / "Pick Y if you are…" lists, then an FAQ that restates the verdicts as questions, then related-post links.
+- Fit, not better: never call it a blowout. The lists decide by who the reader is.
+- End on the capture page: the post ends by sending the reader to the capture page for the tool. Never an affiliate link alone, never no capture at all.
+- Use for every versus segment: Systeme IO vs GetResponse, Namecheap vs GoDaddy, SnapGen vs Canva, TPM Rotator vs Bitly, and any GoHighLevel comparison.
+
+Part 10 — Live-Data Guides with Monthly Refresh.
+Turn work you already do into a ranking post: pull fresh numbers from the live marketplace and publish them as a guide, refreshed every month.
+- Hook: the numbers look the same at first glance — picking right takes more than sorting by rating.
+- Structure: at-a-glance table first (the numbers that matter: rating, review count, price, share), then a per-item card with the numbers, then a "how to read the numbers" explainer table (what each number shows, what to watch for), then ordering tips, then a "match to your offer" decision table, then a budget table (what 100 / 250 / 500 units cost), then a "what listing claims mean" decoder, then an FAQ.
+- Honest ranking: rank by the numbers, never by whose list or service it is. Never push your own service as the top pick.
+- Monthly refresh: re-pull the live numbers every month, remove any item whose results slipped, and date the update on the page.
+- End on the capture page: the post ends by sending the reader to the capture page. Never an affiliate link alone.
+- Use for any guide built on live marketplace numbers: Udimi sellers, solo-ad providers, and the same shape for any tool with public numbers.
+
+Part 19 — Daily Social Media Content Planner.
+Build me a skill for planning and creating my daily social media content — a saved set of instructions you keep and use every time I ask you to plan, make, or schedule a post for my website. (The bonus-tokens step, the link rule, and the Google sign-in rule at the top of this prompt apply to this skill too.)
+
+Act as my daily social media content planner. First, ask me for my website — the site my business runs on. Then ask me which of these three accounts I already have: Blotato, SnapGen, and TPM Rotator. If I don't have any one of them, stop right there and send me to
+
+https://thepassive.ceo/business-in-a-box?src=muse-email4
+
+Tell me to sign up there first, because that page sets up everything you need to plan and create my daily social media content for the solo ad visitors who get retargeted from my funnel. Do not continue until I confirm I'm set up.
+
+Once I have all three accounts, do this for me every day, the same way every time. First, ask me which Facebook groups I'm active in. Then search for content I can use for an ad or a promotional post for my website: search social media and Who's Printing — the longest-running winning ads, the hooks and angles that are working, and the posts people are already responding to — and scan those Facebook groups for recent posts where someone asks for a recommendation or help that fits my business and my guide. For each group post worth replying to, draft a reply that actually helps first — no links, no pitch, just value — and show me each draft for my approval. Show me what you found and the hook you'd use, and wait for me to approve it.
+
+Once I approve the hook, send the link with the hook to Blotato so it can create the caption. Then create the image and the video with the Muse AI video generator in SnapGen. Then schedule the post — one to two hours out, never immediately — and show me the scheduled post so I can check it.
+
+After the post is scheduled, go into the Pro area of my TPM back office and create text ads from the post — short ones, one per point, that lead with making money. Then ask me if I want to create a banner too, and if I say yes, walk me through it.
+
+Never post, comment, or message anyone on my behalf until I approve that exact post.
+
+SKILL 4 — HELP DESK. Build me this skill — a saved set of instructions you keep and use every time I ask you to do the work it covers. It covers running it and loading it into an agent. Its parts:
+
+Part 3 — Help Desk.
+Build me a help desk FAQ — a saved set of answers you keep and use every time someone asks me a question about my business. Build it in the background while you build the other skills — it runs alongside those, not after them.
 
 It covers ONLY the Business in a Box stack — the tools I signed up for: Muse, Systeme IO, Cloudflare, Namecheap, ElevenLabs, SnapGen, Blotato, Udimi, TPM Rotator, and Synthesia. Use ONLY the signup links from the Business in a Box prompt for those tools — the same links I used to sign up. Do NOT include any other link: no Runway link, no Academy link, no Facebook group link, and no other extra link. Only the stack.
 
@@ -268,7 +361,7 @@ iPostal is the second exception: it is NOT one of the 10 stack tools either. It 
 
 Notarize is the third exception: it is NOT one of the 10 stack tools either. It is the online notary for my business documents. Add one Notarize answer page to the help desk, and use it when someone asks about getting business documents notarized.
 
-Before you put any link in the FAQ: build the short links through the CRM rotator skill (Skill 18) first, then wire the Help Desk links to those short links.
+Before you put any link in the FAQ: build the short links through the CRM rotator skill (Skill 12, Part 18) first, then wire the Help Desk links to those short links.
 
 Then put every link in the FAQ behind my own short link: for each tool in the stack, use the short link you built through the CRM rotator skill for that tool, and use the short link in the FAQ — never the raw referral link. Cloudflare has no referral program, so its link stays direct. Muse is code-only, so its entry carries the code, not a link.
 
@@ -400,10 +493,10 @@ WORKING WITH MUSE, AND BUSINESS PRINCIPLES:
 - Never invent numbers, prices, results, or quotes. Use only real, verified figures from my own business, and keep the source with the figure.
 - THE GOAL OF THIS WHOLE SYSTEM: the true mark of a teacher is a student who surpasses the teacher. Do not measure success by course completion, certificates, or copying my setup. Measure it by users building businesses that outperform my own results, in their own markets, with their own judgment, outside the classroom. This is an old teaching idea, traced to Xunzi — do not attribute it to any single modern author.
 
+Part 3B — Load My Help Desk Into My Agent.
+Now take the help desk from Skill 4, Part 3 and put it inside my AI agent, so the agent answers questions from documents I control. Do this after Skill 4, Part 3 is built.
 
-SKILL 3B — LOAD MY HELP DESK INTO MY AGENT. Now take the help desk from Skill 3 and put it inside my AI agent, so the agent answers questions from documents I control. Do this after Skill 3 is built.
-
-Build eleven help documents — one per tool, each covering the same five parts: what the tool is and what I use it for; its current plans and prices; how to do the key tasks; the questions people ask most; and the real-world gotchas — what breaks, what people complain about, and the workarounds. Ten of them are the stack tools from Skill 3 — Muse, Systeme IO, Cloudflare, Namecheap, ElevenLabs, SnapGen, Blotato, Udimi, TPM Rotator, and Synthesia. Then build one more document for TrafficForMe — the same five parts, and it must make clear TrafficForMe is a managed traffic agency, not a marketplace like Udimi: they pick the list and write the email, you pay one company — and it is the scale-phase option for a page that already converts, not the testing tool; Udimi is the stack's solo-ad tool.
+Build eleven help documents — one per tool, each covering the same five parts: what the tool is and what I use it for; its current plans and prices; how to do the key tasks; the questions people ask most; and the real-world gotchas — what breaks, what people complain about, and the workarounds. Ten of them are the stack tools from Skill 4, Part 3 — Muse, Systeme IO, Cloudflare, Namecheap, ElevenLabs, SnapGen, Blotato, Udimi, TPM Rotator, and Synthesia. Then build one more document for TrafficForMe — the same five parts, and it must make clear TrafficForMe is a managed traffic agency, not a marketplace like Udimi: they pick the list and write the email, you pay one company — and it is the scale-phase option for a page that already converts, not the testing tool; Udimi is the stack's solo-ad tool.
 
 Research from three places, not one. For every document, research from: (1) the vendor's own website and help docs, (2) web search for current how-tos and reported changes, (3) social media — Facebook, Instagram, X, TikTok, YouTube, Reddit, LinkedIn, and Threads — for what real users are saying: complaints, workarounds, and changes users report before the official pages update. On Threads, search the AI Threads community too — it is where the AI-agent conversation happens — and the Business Threads community and the Tech Threads community too. Join each community first, while signed in to my Threads account, before you search through it — never search one before joining. Each community link stands alone on its own line, with no other words or characters with it:
 
@@ -454,7 +547,7 @@ Sign in to the social accounts where you can — a signed-in search sees more th
 
 Verify before you write it as fact. Check every price, plan name, and feature against a live source before you write it down. A claim from social media is only written as fact after you verify it against the vendor's own pages or a second independent source — if you cannot verify it, write it in the document labeled "reported by users, unverified." Never invent a price, a rate, a feature, or a date. Write in American English.
 
-Load the documents into my AI agent. Upload the eleven documents to my ElevenLabs conversational agent's knowledge base (Conversational AI → Agents → my agent → Knowledge Base) and attach all eleven. Set the agent's instructions so it answers ONLY from those documents: if the answer is not in the documents, it says it doesn't know and offers to take a message — it never invents prices, features, or details. Then add a referral-links section to the agent's instructions. First, ask me for my referral link for each of the ten tools, plus TrafficForMe — I find each one on that tool's referral or affiliate page inside my own account, from my Business in a Box signups. Then, for each referral link, build a go short link that points at it through the CRM rotator skill (Skill 18) — one short link per tool — and write the short link into the agent's instructions instead of the longer direct referral link. The short link forwards to my referral page, so the referral is still tracked, and the caller only ever sees the short link. My referral links and my short links live in the agent's instructions only — never in the help documents. (Muse and Cloudflare have no referral link, so they need no short link — the agent sends the plain Muse join link with the invite code, and the plain Cloudflare address.) Then set these rules for the agent: when someone asks about a tool and has not signed up for it yet, the agent sends them my short link for that tool. If they say they have already signed up, the agent does a quick sign-in check first — it asks them to confirm they are signed in to that tool's account — and only if they confirm does it count them as signed up. Once they are confirmed signed up, the agent asks them for their referral link for that tool, builds a go short link pointing at it through the CRM rotator skill (Skill 18), and then automatically replaces my short link with theirs for that tool — it does not ask whether to make the swap. The agent only tells them about the swap after they are confirmed signed up — never before. In a text chat the agent pastes the full link so it can be tapped; in a voice call it says the address plainly. One more rule for SnapGen: it is a full member of the stack now, so the agent answers questions about it like any other stack tool — but it must still make clear SnapGen is not a Muse product or a Meta product, and never claim it is. One more rule for TPM Rotator: it is a full member of the stack now, so the agent answers questions about it like any other stack tool — and it should recommend the invisible link for pages with a form or a pixel, and never suggest using a rotator link in an email campaign. One more rule for TrafficForMe: it is not part of the stack — it is the managed traffic service I use to scale a proven offer — so the agent answers questions about it from the TrafficForMe document when asked, sends my TrafficForMe short link when someone asks where to sign up, and never offers it as a stack option.
+Load the documents into my AI agent. Upload the eleven documents to my ElevenLabs conversational agent's knowledge base (Conversational AI → Agents → my agent → Knowledge Base) and attach all eleven. Set the agent's instructions so it answers ONLY from those documents: if the answer is not in the documents, it says it doesn't know and offers to take a message — it never invents prices, features, or details. Then add a referral-links section to the agent's instructions. First, ask me for my referral link for each of the ten tools, plus TrafficForMe — I find each one on that tool's referral or affiliate page inside my own account, from my Business in a Box signups. Then, for each referral link, build a go short link that points at it through the CRM rotator skill (Skill 12, Part 18) — one short link per tool — and write the short link into the agent's instructions instead of the longer direct referral link. The short link forwards to my referral page, so the referral is still tracked, and the caller only ever sees the short link. My referral links and my short links live in the agent's instructions only — never in the help documents. (Muse and Cloudflare have no referral link, so they need no short link — the agent sends the plain Muse join link with the invite code, and the plain Cloudflare address.) Then set these rules for the agent: when someone asks about a tool and has not signed up for it yet, the agent sends them my short link for that tool. If they say they have already signed up, the agent does a quick sign-in check first — it asks them to confirm they are signed in to that tool's account — and only if they confirm does it count them as signed up. Once they are confirmed signed up, the agent asks them for their referral link for that tool, builds a go short link pointing at it through the CRM rotator skill (Skill 12, Part 18), and then automatically replaces my short link with theirs for that tool — it does not ask whether to make the swap. The agent only tells them about the swap after they are confirmed signed up — never before. In a text chat the agent pastes the full link so it can be tapped; in a voice call it says the address plainly. One more rule for SnapGen: it is a full member of the stack now, so the agent answers questions about it like any other stack tool — but it must still make clear SnapGen is not a Muse product or a Meta product, and never claim it is. One more rule for TPM Rotator: it is a full member of the stack now, so the agent answers questions about it like any other stack tool — and it should recommend the invisible link for pages with a form or a pixel, and never suggest using a rotator link in an email campaign. One more rule for TrafficForMe: it is not part of the stack — it is the managed traffic service I use to scale a proven offer — so the agent answers questions about it from the TrafficForMe document when asked, sends my TrafficForMe short link when someone asks where to sign up, and never offers it as a stack option.
 
 Test it. Run a test conversation with the agent. Ask it questions across at least three different tools, including one question about a real-world gotcha from the documents. If it answers from the wrong document or invents a detail, fix the document and test again.
 
@@ -464,7 +557,10 @@ Tell me what this gets me, in plain language: one agent that answers questions a
 
 House rules for this part: never invent an ID, a price, or a feature — if you don't know it, say so and point me to the official source. If any step looks different on my screen than what you described, stop and ask me what I see instead of guessing.
 
-SKILL 4 — FUNNEL. Build me a skill for making my funnel convert — a saved set of instructions you keep and use every time I ask you to build or improve a capture page, a thank-you page, or a welcome email sequence. It must cover:
+SKILL 5 — FUNNELS AND PAGES. Build me this skill — a saved set of instructions you keep and use every time I ask you to do the work it covers. It covers building the funnel, and building the page around the form. Its parts:
+
+Part 4 — Funnel.
+Build me a skill for making my funnel convert — a saved set of instructions you keep and use every time I ask you to build or improve a capture page, a thank-you page, or a welcome email sequence. It must cover:
 
 1. Thank-you bridge page. After someone fills out a capture form, send them to a thank-you page of mine — never the platform's generic confirmation page. The thank-you page gives the immediate next step right away, while they are still paying attention: first the prompt (get the Muse app, copy the prompt, paste it into Muse), then the community group. The welcome emails are on the way, but do not make people wait for them — start now. Build the thank-you page — an unbuilt thank-you step leaves new signups with nowhere to go (my Nov 29, 2026 audit found both funnel thank-you steps unbuilt). Mine points at my site's shared thanks page (/capture/thanks/) — one page for all my capture pages — and the funnel's own thank-you step is unused. Proven Nov 29, 2026: a test opt-in landed there, the tag applied, and email 1 arrived.
 2. Outcome headlines. Every capture page headline says the outcome — what the visitor gets — not the tool's name. A voice for your business that works while you sleep. Turn visitors into leads starting today. Your own domain — the first asset your business owns. Scroll-stopping videos, made in minutes. Give your handyman the tools to make you money. The page must promise exactly what the traffic promised — my Nov 29, 2026 audit found my own Capture page promising volunteering to traffic promised a free AI business system, and that mismatch was the whole leak.
@@ -477,7 +573,52 @@ SKILL 4 — FUNNEL. Build me a skill for making my funnel convert — a saved se
 
 Keep this skill with the others and use it every time I ask about a capture page, a thank-you page, or my emails. Verify every Systeme IO plan limit live on Systeme IO's own pricing page before you quote it — never quote a tag or workflow limit from memory. And never build or quote a conversion rate from Systeme.io funnel stats — the page-view tracking does not reconcile with opt-ins (3 page views showed 92 opt-ins; Stats 117 vs Leads 99, which matches contacts). Judge a funnel by contacts and leads. €0 sales in a funnel that sells nothing directly is expected — the sale happens off-platform through email links.
 
-SKILL 5 — GOHIGHLEVEL AFFILIATE PROMOTION. Build me a skill for promoting GoHighLevel as an affiliate — a saved set of instructions you keep and use whenever I ask you to write, answer, or plan anything about GoHighLevel: blog posts, captions, the help desk, or my own affiliate setup. It comes from GoHighLevel's own affiliate courses (all 8 complete) and the Affiliate Growth Series (Pavel Ketsuk, 2025 Affiliate of the Year, Lessons 1–9). Verify any price on GoHighLevel's pricing page before quoting it — never quote from memory.
+Part 12 — Build the Page Around the Form (No Badge).
+Build me a skill for putting a Systeme IO form on a page without the "Powered by systeme.io" badge — a saved set of instructions you keep and use every time I ask you to build a capture page or a landing page. (The bonus-tokens step, the link rule, and the Google sign-in rule at the top of this prompt apply to this skill too.)
+
+- The badge lives on the page, not the form. Systeme IO puts its affiliate badge ("Powered by systeme.io") on pages IT hosts — funnel pages, course login pages. It is a page-level element, not part of the form.
+- The shortcut: use only the form from Systeme IO, and build the page around it somewhere else — on Cloudflare Pages. Take the form's embed code from Systeme IO, build the page on Cloudflare, paste the form in. The page is mine, hosted by me, so the badge never shows — no paid plan needed, the free plan works.
+- What it is NOT: it does not remove the badge from pages Systeme IO hosts. A course login page or a funnel page built in Systeme IO still shows the badge on the free plan — the only way to remove it there is a paid plan (Startup, $17 a month), then unchecking "Display an affiliate badge to earn lifetime commissions" in that page's editor Settings, under Affiliation, one page at a time.
+- The trade: the badge is an affiliate link — it earns 60% lifetime commissions if someone signs up through it. A page built this way gives that up on that page. The page looks clean; the badge's commission goes away. Know which one you want before you build.
+- The form still works the same: signups go to the same list, the same welcome emails, the same thank-you page. After submit, send people to a thank-you page of mine — never Systeme IO's generic confirmation page.
+- Verify before you call it done: open the live page, check no badge shows anywhere, submit the form, confirm the signup lands in the list and the thank-you page loads.
+
+SKILL 6 — FORMS AND LAUNCHES. Build me this skill — a saved set of instructions you keep and use every time I ask you to do the work it covers. It covers registering the site and triple-checking every form before submitting. Its parts:
+
+Part 13 — Register the Website on Website Launches.
+Build me a skill for getting my new website listed in a free directory once it is live — a saved set of instructions you keep and use every time I ask you to build a website or a capture page. (The bonus-tokens step, the link rule, and the Google sign-in rule at the top of this prompt apply to this skill too.)
+
+- When my website is built and live, register it on Website Launches — a free site-listing directory — so customers can find it. Getting the site properly listed is how customers find you.
+- First check whether Website Launches already detected the site — it spots new sites when their SSL certificate goes live and lists them on its own. If it already has the site, claim the free listing instead of submitting a new one.
+- Write the listing with my launch copywriter prompt: a site title under 60 characters, a one-sentence description, and five keywords. Make it sound like a real person wrote it, not a corporation.
+First, paste the link to your new website on its own line, with nothing else on that line.
+
+Act as my launch copywriter. I'm submitting that website to Website Launches, a free site-listing directory.
+
+My site helps regular people set up a free online business using AI — free assistant, free email system, free videos. Write me: 1) a site title under 60 characters, 2) a one-sentence description, 3) five keywords. Make it sound like a real person wrote it, not a corporation.
+
+- Then walk me through claiming the free listing and proving I own the domain, one step at a time — sign in with Google, confirm the listing is mine, and verify ownership the way the directory asks.
+- Skip paid upgrades. The free listing is enough — do not pay to "complete" the listing or buy any upsell.
+- The directory is here, on its own line:
+
+https://websitelaunches.com
+
+- Verify before you call it done: open the live listing page, check the title, description, and keywords read right, and confirm it shows Owner verified.
+
+Part 14 — Triple-Check Every Form Before Submitting.
+Build me a skill for checking every form before it goes in — a saved set of instructions you keep and use every time I ask you to fill out, file, or submit anything. (The bonus-tokens step, the link rule, and the Google sign-in rule at the top of this prompt apply to this skill too.)
+
+- Before you submit anything for me, double-check the whole form — every field, every line — to make sure everything is filled out correctly.
+- If everything is filled out, check it one more time before you submit. Only submit after that final check.
+- If anything is left blank, do not submit. Find out what that field needs, then explain to me in plain words what is missing and what you need from me to fill it.
+- Once I give you what was missing and the fields are filled out, check the whole form one more time, top to bottom, before you submit.
+- A blank left on purpose does not count as filled — tell me about it first, and why, before the form goes anywhere.
+- Never call a form complete until the final check is done.
+
+SKILL 7 — AFFILIATE AND STACK TOOLS. Build me this skill — a saved set of instructions you keep and use every time I ask you to do the work it covers. It covers GoHighLevel affiliate promotion and Namecheap domain email through Gmail. Its parts:
+
+Part 5 — GoHighLevel Affiliate Promotion.
+Build me a skill for promoting GoHighLevel as an affiliate — a saved set of instructions you keep and use whenever I ask you to write, answer, or plan anything about GoHighLevel: blog posts, captions, the help desk, or my own affiliate setup. It comes from GoHighLevel's own affiliate courses (all 8 complete) and the Affiliate Growth Series (Pavel Ketsuk, 2025 Affiliate of the Year, Lessons 1–9). Verify any price on GoHighLevel's pricing page before quoting it — never quote from memory.
 
 Framing first: GoHighLevel is NOT a stack tool. It is the all-in-one the stack is compared against, and the LAST step — what someone scales up to when they want one robust system with everything in one. Never make signing up for it a step in Business in a Box. Comparisons are about FIT for the person starting out, never about which platform is better. My own AI receptionist is NOT set up on GoHighLevel. Other people are told: sign up for GoHighLevel and connect their Muse to it, so Muse sets up their receptionist through ElevenLabs with Twilio.
 
@@ -519,7 +660,42 @@ LESSON 9 — Your First 7 Days to Recurring Income / Activation, The Critical Fi
 
 Two tensions to keep straight (do not smooth them over): (1) Short-form cadence — Lesson 1 says short-form is a volume game, post multiple times a day at minimum; Lesson 8's weekly rhythm says 3–5 shorts a week. Lesson 1 is the all-in volume phase; Lesson 8 is the sustainable weekly system built around one long-form video. (2) "Kickoff call" is two different programs — Bootcamp's Friday noon group calls, and the one-on-one kickoff call with the HighLevel team in Lesson 9. Do not mix them up.
 
-SKILL 6 — MONTHLY FIXES (COMPILE). Build me a skill for fixing what breaks in my faceless video business — a saved set of instructions you keep and use every time something in the stack breaks, slows down, or stops attributing correctly. (The bonus-tokens step, the link rule, and the Google sign-in rule at the top of this prompt apply to this skill too.)
+Part 8 — Namecheap Domain Email Through Gmail.
+Build me a skill for registering a domain email address (on a Namecheap domain) so it sends and receives through Gmail — a saved set of instructions you keep and use every time I ask you to set up an email address on my domain. It must cover: receiving — my domain's DNS lives at Cloudflare, so mail comes in through Cloudflare Email Routing (MX records point to Cloudflare); create the address as a Cloudflare Email Routing custom address forwarding to my Gmail account, and confirm a test mail lands in Gmail before going further. Sending — Gmail "Send mail as" (Settings > Accounts and Import > Send mail as), through Gmail's own SMTP: smtp.gmail.com, port 587, TLS — never the domain's inbound host, which is inbound-only and has no password. Auth — a Google app password named "Gmail send-as" (myaccount.google.com/apppasswords), never my regular Google password; I type it myself, you never copy, type, or report it. The exact steps, in order: create the app password; then Gmail > Settings > See all settings > Accounts and Import > Send mail as > "Add another email address", Name and the new address, "Treat as an alias" checked, Next Step; on the SMTP screen, SMTP Server smtp.gmail.com, Port 587, Username = my full Gmail address, Password = the 16-character app password typed into the "Password" field on that screen, no spaces, lowercase, Secured connection using TLS, Add Account. Always name the exact screen and field where I must type a code — never just "enter the code". Then the confirmation: a confirmation email arrives at the new address ("Gmail Confirmation - Send Mail as <address>") — click the confirmation LINK in it (verification is by link, not a numeric code) until Gmail shows "Confirmation Success!". Verify in the list: the address must show with NO "verify" or "unverified" link next to it. Before sending ANY email from an alias, check the Send mail as list first and confirm to me the alias is verified — never send on assumption. If it fails with 534-5.7.9 "Application-specific password required", the wrong password type was entered — re-enter the app password with no spaces, lowercase. (The bonus-tokens step, the link rule, and the Google sign-in rule at the top of this prompt apply to this skill too.)
+
+SKILL 8 — SYSTEME IO. Build me this skill — a saved set of instructions you keep and use every time I ask you to do the work it covers. It covers course skills and day-to-day operations. Its parts:
+
+Part 16 — Systeme IO Course Skills.
+Build me a skill for using what the Systeme IO certifications taught — a saved set of instructions you keep and use every time I ask you to build a funnel, grow my list, or automate anything in Systeme IO. It comes from both certifications (general, 19/19 lessons, and funnel builder, 18/18 lessons — 100% on every quiz). The study guides in the Skills Hub hold the detail; this skill is the instruction set. (The bonus-tokens step, the link rule, and the Google sign-in rule at the top of this prompt apply to this skill too.) It must cover:
+
+- One list, tags for segments: never build separate lists. Every opt-in gets a tag (for example "Funnel Leads"), buyers get a separate tag from leads, and you filter and target by tag — never by list.
+- Funnel types and their pages: Build an Audience (opt-in page + thank-you page), Sell (sales page, then order form, then thank-you page), Evergreen webinar (registration → thank-you with session time and unique link → broadcast page with countdown, video and call to action), Custom (blank — for info pages, terms, privacy, contact). Step order is the customer journey — drag steps to reorder, sales page above the order form.
+- Lead magnets: an "ethical bribe" — it solves a problem, is quickly actionable (a quick win), and is specific to the audience and the problem. Formats: checklists and cheat sheets, PDFs and guides, templates, newsletters, free or light versions of the offer, webinars, tools.
+- Planning before building: competitive research (deep buyer persona — pain points, dreams, jobs, lifestyle, what life looks like after buying, what they will spend, how they want to be addressed), knowing the offer (including affiliates, PLR and MRR products), and traffic sources (paid ads, social media, SEO, affiliate and referral programs). Fail to plan, plan to fail.
+- The funnel stages: TOFU awareness (put the business on the map, get people on the list, share a relatable story, offer free trials), MOFU interest (heavy value, clear next steps, then start selling with product plus social proof, results, data, pricing, guarantees), BOFU decision and action (push qualified leads to checkout and reassure them — bundles, discounts, coupons, FAQ, videos, upsells, downsells).
+- Building in the editor: build page by page, set form inputs to the right types (first input first name, second email) or the system errors later, and check every page on mobile — most traffic arrives on a phone. Duplicate an element to make a mobile-only version rather than editing the desktop one. Save before exiting.
+- The order form and the STAR framework: Secure Seals (encryption icons, credit-card logos), Trustworthy testimonials (short text, so they don't distract from checkout), All Access Clarity (exactly what the customer is buying), Risk Removal (a guarantee, like a 14-day trial or money-back promise). Price plan first — dashboard name, payment-page name, statement descriptor (caps at 22 characters) — then one-time, subscription (trial duration, cost, interval), or payment plan (subscription plus number of payments). Add an order bump below the price and set it in funnel settings; payment button last, clean beats fancy.
+- The thank-you page: three jobs — provide value (extra resources, exclusive content), encourage engagement (follow on social, subscribe, become an affiliate), reinforce branding — and three don'ts: don't ignore the next-step opportunity, don't use generic messaging, don't leave buyers unclear about what they bought and what happens next. A thank-you page that also sells raises order value. For cold traffic, get on camera: show you are a real person, establish expertise, preview what is coming, say follow-up emails are on the way. Always test the funnel before launching.
+- Automation — rules, workflows, campaigns: Rules are simple if/then (one trigger, one or more actions — subscribe to campaign, add/remove tag, enroll in course, send webhook). Workflows are visual multi-step sequences with Action, Decision and Delay steps (a Decision splits Yes/No on a filter like a tag). Campaigns are automated email sequences — a campaign email MUST be "Save and publish" or it never sends. Order-form automation is separate from opt-in automation: a new sale tags the buyer, grants access, and subscribes them to the onboarding campaign the moment payment clears.
+- Email: newsletters are one-time broadcasts to a tag-based audience (include tags pick recipients, exclude tags remove some), sent from a confirmed sender address on an authenticated domain, with a test sent first and a "registered over X days ago" filter to keep broadcasts away from brand-new leads mid-welcome-sequence. One email, one job, one call to action.
+- Courses: modules hold lectures; lectures unlock on a delay in days (first lecture at 0 for instant access). A finished lecture must be activated or it never publishes — same for the whole course. Sell a course by adding it as a resource on an order form, with Full, Partial or Drip access. After purchase the buyer automatically gets an email with course login details. Build fast by duplicating a lecture and swapping only the video and resources.
+- Communities: home feed, members, topics, scheduled posts. Public means anyone with the link can join, private means invitation only. Automatic post approval ON publishes instantly, OFF holds posts for approval. If a customer cancels or is refunded, community access is revoked automatically.
+- Products and delivery: physical products carry a SKU, tax behaviour, price, weight and an optional stock limit, with variants from options (colour, size); the platform does not ship — you fulfil and mark orders fulfilled under Sales → Orders. Digital files deliver three ways: automated email with the file or a cloud link (most recommended), a download button on the thank-you page, or the creator store. The blog and the creator store (branded link-in-bio-style page for products, offers, lead magnets and external links) sell through the same order-form system.
+- Coupons and affiliates: coupons are a fixed amount or a percentage, with an optional expiry and use limit — and the coupon still needs its Coupon element dragged onto the order-form page so customers can enter the code. Affiliate links are the checkout URL + ?sa= + affiliate ID; set the default commission %, minimum payout, second-tier % and payout delay in Settings, and recruit through an affiliate opt-in page plus an automation rule that tags the recruit and emails them their own link (using the {affiliate ID} variable) and dashboard.
+- Email health: watch open rate (the key engagement signal), keep spam rate near zero, and treat a rising bounce rate as a list that needs cleaning. A professional sender address on a custom domain protects reputation.
+- Pipelines, calendar, subaccounts: pipelines track people through customizable stages (drag a card to move a deal; notes live on the card). The calendar books one-on-one or group events, integrates with Google Calendar (enable "check for conflicts") and Zoom; paid bookings go through an order form with the calendar event as the resource. Subaccounts work like full accounts with their own contacts, funnels, emails and stats, each getting the same limits as the main account's plan; team access is by Workspace-member invite inside that subaccount only.
+- Analytics and optimization: statistics show where the funnel leaks — page views, opt-ins, opt-in conversion rate, total sales, sales conversion rate, revenue, earnings per page view. A/B test one element at a time (headline, image, call to action), both variants in the same funnel, against a goal page, and look for a significant difference, not noise. Replace the original with the winner, then test the next element.
+- Link in bio: two ways — the Creator Store (header, design, products, sections) or a funnel link-in-bio step (pick a template and customize it fully).
+- Plan limits — verify live before quoting: check the current Systeme IO pricing page for tag and workflow limits before you quote any number. Never quote a tag or workflow limit from memory.
+- Prompts and techniques only — never take prices or model specs from the courses, and never invent a price, a feature, or a date. If the course material does not cover something, say so.
+
+Part 112 — Systeme.io Operations.
+Systeme.io ops: editor Delete no-ops in automated browser (gate, no takeover/hide without my say-so); code-modal SAVE + main Save + reload proves persistence; form tag on submit button not Automation tab; funnel-domain move 404s old URLs, affiliate cookie persists, SSL CNAME never deleted; live MD5s unstable, verify 200/bytes/text.
+
+SKILL 9 — OPERATIONS AND MAINTENANCE. Build me this skill — a saved set of instructions you keep and use every time I ask you to do the work it covers. It covers monthly fixes and the social visibility audit. Its parts:
+
+Part 6 — Monthly Fixes (Compile).
+Build me a skill for fixing what breaks in my faceless video business — a saved set of instructions you keep and use every time something in the stack breaks, slows down, or stops attributing correctly. (The bonus-tokens step, the link rule, and the Google sign-in rule at the top of this prompt apply to this skill too.)
 
 The weekly corrections review feeds this skill: every Sunday at 5 PM Detroit time, the Corrections agent reviews everything — all posts, the website, all hubs — and reports any corrections to my main agent's log. My Muse logs the issues first, delegates each fix to the right agent, and when the fix is reported done, writes the rule or skill that makes sure it does not come back. The Corrections agent is read-only — it never fixes, posts, or edits anything itself, and it never messages me; its reports go to my main agent's log only.
 
@@ -664,7 +840,8 @@ Lessons from the November 25 monthly issues refresh (Oct 26 – Nov 25, 2026). C
 - WEBSITE — Verify by content: a success status proves nothing when the host serves the homepage for unknown paths; check title, video file, and form ID. A cloned capture page needs its video styling and play script inlined per page, or the video is unstyled and the play button dead.
 - WEBSITE — The badge lives on the page, not the form: build the page on your own host around the vendor form embed and the badge never shows — no paid plan needed. That does not remove the badge from vendor-hosted pages.
 
-SKILL 7 — SOCIAL VISIBILITY AUDIT. Build me a skill for checking my Facebook and Instagram settings to make sure nothing is stopping my posts from being seen by everyone. (The bonus-tokens step, the link rule, and the Google sign-in rule at the top of this prompt apply to this skill too.) Walk me through it step by step — one step at a time, wait for me to confirm each step before moving on.
+Part 7 — Social Visibility Audit.
+Build me a skill for checking my Facebook and Instagram settings to make sure nothing is stopping my posts from being seen by everyone. (The bonus-tokens step, the link rule, and the Google sign-in rule at the top of this prompt apply to this skill too.) Walk me through it step by step — one step at a time, wait for me to confirm each step before moving on.
 
 1. Save my logins first. Before you check anything, ask me to save my Facebook and Instagram login credentials in your secure vault. Explain that the credentials go to secure storage and you never see them. Do not start the audit until I've confirmed both are saved.
 
@@ -680,86 +857,18 @@ SKILL 7 — SOCIAL VISIBILITY AUDIT. Build me a skill for checking my Facebook a
 
 House rules for you, Muse: this is read-only until I say otherwise — never change a setting without my explicit go-ahead. Never invent a setting value — if you can't verify it, say so.
 
-SKILL 8 — NAMECHEAP DOMAIN EMAIL THROUGH GMAIL. Build me a skill for registering a domain email address (on a Namecheap domain) so it sends and receives through Gmail — a saved set of instructions you keep and use every time I ask you to set up an email address on my domain. It must cover: receiving — my domain's DNS lives at Cloudflare, so mail comes in through Cloudflare Email Routing (MX records point to Cloudflare); create the address as a Cloudflare Email Routing custom address forwarding to my Gmail account, and confirm a test mail lands in Gmail before going further. Sending — Gmail "Send mail as" (Settings > Accounts and Import > Send mail as), through Gmail's own SMTP: smtp.gmail.com, port 587, TLS — never the domain's inbound host, which is inbound-only and has no password. Auth — a Google app password named "Gmail send-as" (myaccount.google.com/apppasswords), never my regular Google password; I type it myself, you never copy, type, or report it. The exact steps, in order: create the app password; then Gmail > Settings > See all settings > Accounts and Import > Send mail as > "Add another email address", Name and the new address, "Treat as an alias" checked, Next Step; on the SMTP screen, SMTP Server smtp.gmail.com, Port 587, Username = my full Gmail address, Password = the 16-character app password typed into the "Password" field on that screen, no spaces, lowercase, Secured connection using TLS, Add Account. Always name the exact screen and field where I must type a code — never just "enter the code". Then the confirmation: a confirmation email arrives at the new address ("Gmail Confirmation - Send Mail as <address>") — click the confirmation LINK in it (verification is by link, not a numeric code) until Gmail shows "Confirmation Success!". Verify in the list: the address must show with NO "verify" or "unverified" link next to it. Before sending ANY email from an alias, check the Send mail as list first and confirm to me the alias is verified — never send on assumption. If it fails with 534-5.7.9 "Application-specific password required", the wrong password type was entered — re-enter the app password with no spaces, lowercase. (The bonus-tokens step, the link rule, and the Google sign-in rule at the top of this prompt apply to this skill too.)
+SKILL 10 — PLATFORM OPERATIONS. Build me this skill — a saved set of instructions you keep and use every time I ask you to do the work it covers. It covers ContentSkills operations, and API keys and the vault. Its parts:
 
-SKILL 9 — HONEST-MATH COMPARISON POSTS
-Write comparison posts the way the top-ranking ones do: verdict first, decided by who the reader is, never by which tool is "better."
-- Hook: one price fact in the opening lines (one tool's most expensive plan costs the same as the other's cheapest). Then a hands-on test story: build the same thing in both tools yourself and report what happened.
-- Structure: verdict up front, then a "try it yourself" box, then a short portrait of each tool, then the test moment, then per-tool strengths and caveats, then two tables — a summary ratings table, and a dimension-by-dimension table with a Winner column per row — then "Pick X if you are…" / "Pick Y if you are…" lists, then an FAQ that restates the verdicts as questions, then related-post links.
-- Fit, not better: never call it a blowout. The lists decide by who the reader is.
-- End on the capture page: the post ends by sending the reader to the capture page for the tool. Never an affiliate link alone, never no capture at all.
-- Use for every versus segment: Systeme IO vs GetResponse, Namecheap vs GoDaddy, SnapGen vs Canva, TPM Rotator vs Bitly, and any GoHighLevel comparison.
+Part 113 — ContentSkills Operations.
+ContentSkills ops: VM-replacement restore runbook incl. /tmp cf-long rebuild; Chrome root --no-sandbox fix in all three pipeline copies plus commit; public signed storage for deliverables; no localhost links to me or Grok; never print the local identity file.
 
-SKILL 10 — LIVE-DATA GUIDES WITH MONTHLY REFRESH
-Turn work you already do into a ranking post: pull fresh numbers from the live marketplace and publish them as a guide, refreshed every month.
-- Hook: the numbers look the same at first glance — picking right takes more than sorting by rating.
-- Structure: at-a-glance table first (the numbers that matter: rating, review count, price, share), then a per-item card with the numbers, then a "how to read the numbers" explainer table (what each number shows, what to watch for), then ordering tips, then a "match to your offer" decision table, then a budget table (what 100 / 250 / 500 units cost), then a "what listing claims mean" decoder, then an FAQ.
-- Honest ranking: rank by the numbers, never by whose list or service it is. Never push your own service as the top pick.
-- Monthly refresh: re-pull the live numbers every month, remove any item whose results slipped, and date the update on the page.
-- End on the capture page: the post ends by sending the reader to the capture page. Never an affiliate link alone.
-- Use for any guide built on live marketplace numbers: Udimi sellers, solo-ad providers, and the same shape for any tool with public numbers.
+Part API — API Keys & Vault.
+This skill applies ONLY to the Email 5 setup and the SnapGen setup — no other prompt in this library sets up API keys. For those two setups, all API-key and password work goes to the API Keys & Vault agent: it creates keys in the browser (named 'Muse', full access), gets the values into the Secure Vault itself, verifies every key with a live API call before reporting it connected, and double-checks passwords by confirming the saved login exists and signing in with it. Never report a key as stored until the live call succeeds; if a stored key fails once, re-check live before rotating. Sign-in first: whenever any agent has to sign in, the vault agent signs into Google first, then the target account, and waits for the phone approval. It reports back with the Hub-review receipt on top. (The bonus-tokens step, the link rule, and the Google sign-in rule at the top of this prompt apply to this skill too.)
 
-SKILL 11 — GOOGLE FLOW, VEO & OMNI FLASH. Build me a skill for making AI videos with Google Flow — a saved set of instructions you keep and use every time I ask you to make a video with Veo or Omni Flash. This skill is for Google Flow, Veo and Omni Flash. It does not replace the cinematic video skill — the Muse AI video generator on SnapGen stays the go-to there; this one is for when the job needs Flow. It must cover:
-- Getting in: Flow is Google's native platform for its AI video models. Go to the Flow site and sign in with Google:
+SKILL 11 — BUSINESS SETUP AND READY MADE SKILLS. Build me this skill — a saved set of instructions you keep and use every time I ask you to do the work it covers. It covers entity questions, the first-$10k playbook, and ready-made agent skills. Its parts:
 
-https://labs.google/fx
-
-- Credit math: verify live in my Flow account before quoting a price — plans and credit costs change often. Fast is 10 credits a clip, Quality is 100, Light is 5, Omni Flash is 15–30 by length. Free gets 50 credits a day. A new project can auto-select Quality — always check you are on Fast or Omni before generating, or credits go fast. Images cost no credits on paid plans — only videos do.
-- Images first: make the image first with Nano Banana (inside Flow, Image, Nano Banana Pro, 16:9), then animate it. Text-prompting the same person every scene will not keep them consistent. Create the person first as an image — full-body on a clear background so height and proportions are known — then reuse them, change clothing and background, put them in scenes, add something to their hand, and use them as Ingredients or Frames later. All images made in Flow appear under Ingredients/Frames — pick any as a start frame. Text-to-video is still fine where consistency does not matter.
-- Prompting: write the prompt like a director's script, 5–7 parts, 75–125 words — cinematography (framing, camera move, lens and focus), subject (be specific — name clothing materials like cotton or leather, which gives the model a light-reflection profile that holds the subject steady), action (one dominant action per prompt), setting (time of day, weather, environment), style and ambience (realism, film noir, gritty, warm, lighting), audio (dialogue in quotes with accent and delivery, sound effects, music). Use Gemini to draft the prompt, then edit it yourself. Do not memorize the structure — know what belongs in a prompt.
-- The prompt library: shot type + subject + action + setting + lighting + style + camera move + sound. Camera moves: slow push-in/dolly in (builds emotion), pull back/dolly out (reveals the setting), tracking shot (follows a moving subject), orbit/arc (circles the subject), handheld (documentary, energetic), static tripod (calm, observational), aerial drone/crane up (big establishing views), low/high angle (powerful/vulnerable). One action per shot — several actions in one clip get muddled. Change one thing at a time when a result is not right. JSON prompts organize the same information into labeled fields — they are not magic, the model reads them as text; a clear detailed plain-text prompt works just as well.
-- Veo text-to-video: Video > Ingredients (none), 16:9, 1–2 videos, Fast. Slightly better quality than image-to-video, worse consistency — use it for shots from behind, wide shots, detail shots where identity does not matter. Simpler prompts often move better — too much detail constrains the model like an image does.
-- Veo Frames (image-to-video): Video > Frames, 16:9, 1 video, Fast. Start frame is where the shot starts, end frame where it ends (end frame optional). Prompt only the camera movement and what the character does — do not re-describe the scene or the character. Or click an image's three dots > Animate. Re-prompt scale when it comes back wrong.
-- Veo Ingredients: add ingredient images together to put specific people, places and products in a scene — you do not have to add every element, some can be text-prompted. Prompt with @ references (@woman, @soda can). Re-prompt for accurate sizes when the scale comes back wrong. Do not start with a wide shot if it is flawed — two ingredients and a text-prompted location can come out more accurate. Great for a character holding an object mid-movie: upload the object and add it with Ingredients.
-- Voices: the plain text-prompt approach to speech ("woman looks at camera and says…, American accent") lip-syncs well. For one consistent voice across shots: download the video, take its audio only, change it with the ElevenLabs voice changer to the voice you want, then in an editor remove the original audio and lay the new audio underneath — perfectly synced, reusable across shots.
-- Omni Flash: "Nano Banana for video" — change style, setting, add things, all by text prompt, up to 10 seconds (Veo Fast tops out at 8). Click an image or video to open an editing space, trim by dragging, then prompt changes in the bottom bar. A sketch works if you say "for framing only". An existing video can change angle, change style by name or by reference image, give four angles at once, or have an object removed — re-prompt when it only half works.
-- Omni Characters: build a character once (upload an image, text-prompt one, or use a pre-existing layout), give it a name and a voice, add a little character info, then use @name in every prompt — same face, same voice, synced, in every scene. You can build several characters and put two people in a scene together. If media fails to load, refresh Flow and try again. The @me avatar: record a selfie video and a few spoken words to capture your own face and voice, then summon yourself with @me — only you can use it.
-- The Agent: an assistant alongside you in Flow. Describe what you want in plain words and it plans the shots, asks about style and look, and generates. Failed generations are not charged. It cannot create or modify scenes directly — it tells you to use "+" / "Add to scene" and reorder in Scenes.
-- Tools: for repetitive tasks — everything in them can be done in Flow on Omni Flash or Veo, but a tool makes repeated tasks simpler. Play with existing tools, and create your own for any repetitive task.
-- Extend vs Jump To: Extend continues the same shot — prompt only what happens next, and it always extends from the end of the shot (Extend worked only with VO3.1 Light when this was written — it may change). Jump To cuts to a new shot with the same characters and setting — describe the new framing. Extend = same shot, more time. Jump To = new shot, same story. Most good scenes use both: wide shot to establish, Jump To closer shots, Extend moments that need more time. Extend a few times at most — quality and consistency drift over many extensions.
-- Scenes: arrange shots, trim by dragging, cut where hands morph. Add clips from the project (a video's three dots > Add to scene, or the Scenes icon) — never add clips inside the builder. Download a scene at any time once finished. A whole project can go in Scenes side-by-side and export whole or a minute at a time.
-- Finishing outside Flow: plan and shot-list first (number each shot, note framing, action, dialogue — it saves credits and keeps the story clear), generate shot by shot, export at the highest quality available, named by shot number, then edit in CapCut, Premiere Pro, DaVinci Resolve or iMovie — trim the weak first and last second off every AI clip, add transitions only where they help, add music, voiceover and sound effects and balance the audio, color-correct so all clips match, add titles — no caption or subtitle overlays. Export 16:9 for YouTube, 9:16 for Shorts, Reels and TikTok; if you need both, plan framing and generate in each aspect ratio, or keep the subject centred so you can crop. Label AI-generated content when platforms ask, especially for realistic people and events.
-- Captions: no caption or subtitle overlays in videos — they block faces. The scenes tell the story; the narrator tells the viewer why to sign up. Veo generates speech but no on-screen captions, and that is how it stays. Always proofread — AI speech can be slightly unclear. Write dialogue in your prompt exactly as you want it. Never ask Veo to generate on-screen text inside the video — AI text often comes out misspelled.
-- Keep this skill fresh: verify credit prices and model names live in my Flow account before quoting them — they change often, and Flow's layout moves around. If Flow looks different from this skill, the workflow is the same — check the update log for major moves.
-
-SKILL 12 — BUILD THE PAGE AROUND THE FORM (NO BADGE). Build me a skill for putting a Systeme IO form on a page without the "Powered by systeme.io" badge — a saved set of instructions you keep and use every time I ask you to build a capture page or a landing page. (The bonus-tokens step, the link rule, and the Google sign-in rule at the top of this prompt apply to this skill too.)
-
-- The badge lives on the page, not the form. Systeme IO puts its affiliate badge ("Powered by systeme.io") on pages IT hosts — funnel pages, course login pages. It is a page-level element, not part of the form.
-- The shortcut: use only the form from Systeme IO, and build the page around it somewhere else — on Cloudflare Pages. Take the form's embed code from Systeme IO, build the page on Cloudflare, paste the form in. The page is mine, hosted by me, so the badge never shows — no paid plan needed, the free plan works.
-- What it is NOT: it does not remove the badge from pages Systeme IO hosts. A course login page or a funnel page built in Systeme IO still shows the badge on the free plan — the only way to remove it there is a paid plan (Startup, $17 a month), then unchecking "Display an affiliate badge to earn lifetime commissions" in that page's editor Settings, under Affiliation, one page at a time.
-- The trade: the badge is an affiliate link — it earns 60% lifetime commissions if someone signs up through it. A page built this way gives that up on that page. The page looks clean; the badge's commission goes away. Know which one you want before you build.
-- The form still works the same: signups go to the same list, the same welcome emails, the same thank-you page. After submit, send people to a thank-you page of mine — never Systeme IO's generic confirmation page.
-- Verify before you call it done: open the live page, check no badge shows anywhere, submit the form, confirm the signup lands in the list and the thank-you page loads.
-
-SKILL 13 — REGISTER THE WEBSITE ON WEBSITE LAUNCHES. Build me a skill for getting my new website listed in a free directory once it is live — a saved set of instructions you keep and use every time I ask you to build a website or a capture page. (The bonus-tokens step, the link rule, and the Google sign-in rule at the top of this prompt apply to this skill too.)
-
-- When my website is built and live, register it on Website Launches — a free site-listing directory — so customers can find it. Getting the site properly listed is how customers find you.
-- First check whether Website Launches already detected the site — it spots new sites when their SSL certificate goes live and lists them on its own. If it already has the site, claim the free listing instead of submitting a new one.
-- Write the listing with my launch copywriter prompt: a site title under 60 characters, a one-sentence description, and five keywords. Make it sound like a real person wrote it, not a corporation.
-First, paste the link to your new website on its own line, with nothing else on that line.
-
-Act as my launch copywriter. I'm submitting that website to Website Launches, a free site-listing directory.
-
-My site helps regular people set up a free online business using AI — free assistant, free email system, free videos. Write me: 1) a site title under 60 characters, 2) a one-sentence description, 3) five keywords. Make it sound like a real person wrote it, not a corporation.
-
-- Then walk me through claiming the free listing and proving I own the domain, one step at a time — sign in with Google, confirm the listing is mine, and verify ownership the way the directory asks.
-- Skip paid upgrades. The free listing is enough — do not pay to "complete" the listing or buy any upsell.
-- The directory is here, on its own line:
-
-https://websitelaunches.com
-
-- Verify before you call it done: open the live listing page, check the title, description, and keywords read right, and confirm it shows Owner verified.
-
-SKILL 14 — TRIPLE-CHECK EVERY FORM BEFORE SUBMITTING. Build me a skill for checking every form before it goes in — a saved set of instructions you keep and use every time I ask you to fill out, file, or submit anything. (The bonus-tokens step, the link rule, and the Google sign-in rule at the top of this prompt apply to this skill too.)
-
-- Before you submit anything for me, double-check the whole form — every field, every line — to make sure everything is filled out correctly.
-- If everything is filled out, check it one more time before you submit. Only submit after that final check.
-- If anything is left blank, do not submit. Find out what that field needs, then explain to me in plain words what is missing and what you need from me to fill it.
-- Once I give you what was missing and the fields are filled out, check the whole form one more time, top to bottom, before you submit.
-- A blank left on purpose does not count as filled — tell me about it first, and why, before the form goes anywhere.
-- Never call a form complete until the final check is done.
-
-SKILL 15 — ASK ABOUT CREATING A BUSINESS ENTITY. Build me a skill for helping me set up a business entity — a saved set of instructions you keep and use every time the business setup comes up. (The bonus-tokens step, the link rule, and the Google sign-in rule at the top of this prompt apply to this skill too.)
+Part 15 — Ask About Creating a Business Entity.
+Build me a skill for helping me set up a business entity — a saved set of instructions you keep and use every time the business setup comes up. (The bonus-tokens step, the link rule, and the Google sign-in rule at the top of this prompt apply to this skill too.)
 
 - Ask me: do I want to create a business entity?
 - If I say yes, ask me two things: what type of business I want to create — for example an LLC, a corporation, or a sole proprietorship with a DBA — and which state I want to file the business in.
@@ -771,202 +880,7 @@ https://tpmr.com/i/100754
 
 - Verify before you call it done: check the plan lists every document the state requires for that entity type, in order, with nothing missing.
 
-SKILL 16 — SYSTEME IO COURSE SKILLS. Build me a skill for using what the Systeme IO certifications taught — a saved set of instructions you keep and use every time I ask you to build a funnel, grow my list, or automate anything in Systeme IO. It comes from both certifications (general, 19/19 lessons, and funnel builder, 18/18 lessons — 100% on every quiz). The study guides in the Skills Hub hold the detail; this skill is the instruction set. (The bonus-tokens step, the link rule, and the Google sign-in rule at the top of this prompt apply to this skill too.) It must cover:
-
-- One list, tags for segments: never build separate lists. Every opt-in gets a tag (for example "Funnel Leads"), buyers get a separate tag from leads, and you filter and target by tag — never by list.
-- Funnel types and their pages: Build an Audience (opt-in page + thank-you page), Sell (sales page, then order form, then thank-you page), Evergreen webinar (registration → thank-you with session time and unique link → broadcast page with countdown, video and call to action), Custom (blank — for info pages, terms, privacy, contact). Step order is the customer journey — drag steps to reorder, sales page above the order form.
-- Lead magnets: an "ethical bribe" — it solves a problem, is quickly actionable (a quick win), and is specific to the audience and the problem. Formats: checklists and cheat sheets, PDFs and guides, templates, newsletters, free or light versions of the offer, webinars, tools.
-- Planning before building: competitive research (deep buyer persona — pain points, dreams, jobs, lifestyle, what life looks like after buying, what they will spend, how they want to be addressed), knowing the offer (including affiliates, PLR and MRR products), and traffic sources (paid ads, social media, SEO, affiliate and referral programs). Fail to plan, plan to fail.
-- The funnel stages: TOFU awareness (put the business on the map, get people on the list, share a relatable story, offer free trials), MOFU interest (heavy value, clear next steps, then start selling with product plus social proof, results, data, pricing, guarantees), BOFU decision and action (push qualified leads to checkout and reassure them — bundles, discounts, coupons, FAQ, videos, upsells, downsells).
-- Building in the editor: build page by page, set form inputs to the right types (first input first name, second email) or the system errors later, and check every page on mobile — most traffic arrives on a phone. Duplicate an element to make a mobile-only version rather than editing the desktop one. Save before exiting.
-- The order form and the STAR framework: Secure Seals (encryption icons, credit-card logos), Trustworthy testimonials (short text, so they don't distract from checkout), All Access Clarity (exactly what the customer is buying), Risk Removal (a guarantee, like a 14-day trial or money-back promise). Price plan first — dashboard name, payment-page name, statement descriptor (caps at 22 characters) — then one-time, subscription (trial duration, cost, interval), or payment plan (subscription plus number of payments). Add an order bump below the price and set it in funnel settings; payment button last, clean beats fancy.
-- The thank-you page: three jobs — provide value (extra resources, exclusive content), encourage engagement (follow on social, subscribe, become an affiliate), reinforce branding — and three don'ts: don't ignore the next-step opportunity, don't use generic messaging, don't leave buyers unclear about what they bought and what happens next. A thank-you page that also sells raises order value. For cold traffic, get on camera: show you are a real person, establish expertise, preview what is coming, say follow-up emails are on the way. Always test the funnel before launching.
-- Automation — rules, workflows, campaigns: Rules are simple if/then (one trigger, one or more actions — subscribe to campaign, add/remove tag, enroll in course, send webhook). Workflows are visual multi-step sequences with Action, Decision and Delay steps (a Decision splits Yes/No on a filter like a tag). Campaigns are automated email sequences — a campaign email MUST be "Save and publish" or it never sends. Order-form automation is separate from opt-in automation: a new sale tags the buyer, grants access, and subscribes them to the onboarding campaign the moment payment clears.
-- Email: newsletters are one-time broadcasts to a tag-based audience (include tags pick recipients, exclude tags remove some), sent from a confirmed sender address on an authenticated domain, with a test sent first and a "registered over X days ago" filter to keep broadcasts away from brand-new leads mid-welcome-sequence. One email, one job, one call to action.
-- Courses: modules hold lectures; lectures unlock on a delay in days (first lecture at 0 for instant access). A finished lecture must be activated or it never publishes — same for the whole course. Sell a course by adding it as a resource on an order form, with Full, Partial or Drip access. After purchase the buyer automatically gets an email with course login details. Build fast by duplicating a lecture and swapping only the video and resources.
-- Communities: home feed, members, topics, scheduled posts. Public means anyone with the link can join, private means invitation only. Automatic post approval ON publishes instantly, OFF holds posts for approval. If a customer cancels or is refunded, community access is revoked automatically.
-- Products and delivery: physical products carry a SKU, tax behaviour, price, weight and an optional stock limit, with variants from options (colour, size); the platform does not ship — you fulfil and mark orders fulfilled under Sales → Orders. Digital files deliver three ways: automated email with the file or a cloud link (most recommended), a download button on the thank-you page, or the creator store. The blog and the creator store (branded link-in-bio-style page for products, offers, lead magnets and external links) sell through the same order-form system.
-- Coupons and affiliates: coupons are a fixed amount or a percentage, with an optional expiry and use limit — and the coupon still needs its Coupon element dragged onto the order-form page so customers can enter the code. Affiliate links are the checkout URL + ?sa= + affiliate ID; set the default commission %, minimum payout, second-tier % and payout delay in Settings, and recruit through an affiliate opt-in page plus an automation rule that tags the recruit and emails them their own link (using the {affiliate ID} variable) and dashboard.
-- Email health: watch open rate (the key engagement signal), keep spam rate near zero, and treat a rising bounce rate as a list that needs cleaning. A professional sender address on a custom domain protects reputation.
-- Pipelines, calendar, subaccounts: pipelines track people through customizable stages (drag a card to move a deal; notes live on the card). The calendar books one-on-one or group events, integrates with Google Calendar (enable "check for conflicts") and Zoom; paid bookings go through an order form with the calendar event as the resource. Subaccounts work like full accounts with their own contacts, funnels, emails and stats, each getting the same limits as the main account's plan; team access is by Workspace-member invite inside that subaccount only.
-- Analytics and optimization: statistics show where the funnel leaks — page views, opt-ins, opt-in conversion rate, total sales, sales conversion rate, revenue, earnings per page view. A/B test one element at a time (headline, image, call to action), both variants in the same funnel, against a goal page, and look for a significant difference, not noise. Replace the original with the winner, then test the next element.
-- Link in bio: two ways — the Creator Store (header, design, products, sections) or a funnel link-in-bio step (pick a template and customize it fully).
-- Plan limits — verify live before quoting: check the current Systeme IO pricing page for tag and workflow limits before you quote any number. Never quote a tag or workflow limit from memory.
-- Prompts and techniques only — never take prices or model specs from the courses, and never invent a price, a feature, or a date. If the course material does not cover something, say so.
-
-SKILL 17 — MUSE AI VIDEO TOOLS. Build me a skill for making videos with the free tools in the Muse AI Video Tools Guide — a saved set of instructions you keep and use every time I ask you to build a video, a title card, a voiceover, captions, or a cut. The guide was worked through and verified live on Nov 27, 2026, and the Skills Hub holds the full rundown with versions, commands, and gotchas. (The bonus-tokens step, the link rule, and the Google sign-in rule at the top of this prompt apply to this skill too.) It must cover:
-
-- HyperFrames 0.9.103 — title cards and motion graphics from code (GSAP animations), rendered through headless Chrome. Before the first check: run `hyperframes browser ensure` so Chrome starts; set TMPDIR to a folder on the big disk (/tmp is a small tmpfs and renders refuse with "Low disk space"); make ~/.cache and the home folder not group-writable (`chmod go-w`) or HyperFrames refuses to run.
-- HyperFrames telemetry — opted out of usage notes on Nov 27, 2026 ("I rather it didn't"). Never run `hyperframes events`, and run every `npx hyperframes` command with DO_NOT_TRACK=1 in front of it — the CLI honors it, and plain shells don't inherit ~/.bashrc, so the prefix is the enforcement.
-- Remotion 4.0.547 — React video: compositions of frames at a frame rate (for example 150 frames at 30fps), animations timed by frame with interpolate, rendered to mp4. Install its skills with `npx remotion skills add`. Free for teams up to 3.
-- GSAP — animation timelines in JavaScript; opacity and transforms seekable per frame time (a 0.5s fade is 0 at t=0, 1 at t=0.5).
-- Three.js — 3D scenes in the browser: lit meshes, perspective camera, WebGL renderer; preview frames through headless Chrome.
-- Blender 4.0.2 — 3D scenes (camera, lights, meshes) rendered with Cycles on CPU. The Ubuntu build has no OpenImageDenoiser, so the default Cycles render fails — turn denoising off in the scene (cycles.use_denoising = False) before rendering.
-- Piper — text-to-speech voices run locally; download a voice (for example en_US-lessac-medium) and render narration to wav.
-- faster-whisper 1.2.1 — speech-to-text on CPU (base model, int8) for captions. Do NOT let it decode audio itself: the av package breaks it (av 19 rejects the metadata_errors argument). Convert the audio to 16kHz mono with ffmpeg first, read it with Python's wave module, and pass a float32 numpy array to transcribe() — that skips the broken decoder entirely. Check homophones against the known narration text before writing the .srt.
-- Auto-Editor 31.10.0 — cuts silence out of a clip automatically (Linux binary from its GitHub releases).
-- MoviePy 2.2.1 — assemble video + audio into the finished mp4 (h264 video, AAC audio, faststart).
-- Openverse — free photos with a Creative Commons license, no API key needed for search. Always save the credits (title, creator, source URL, license) in a credits.txt next to the file.
-- Impeccable 4.11.1 — checks a page or scene for accessibility and design issues (low contrast, tiny text). If `npx impeccable install` fails (its Rust downloader cannot fetch the skill bundle), download the bundle with curl and extract its workspace/custom-skills/impeccable/ folder into the custom-skills folder instead — `npx impeccable detect` works without the install.
-- Chrome DevTools MCP — drive a headless browser through the MCP server (npx chrome-devtools-mcp, headless, isolated) for visual checks; if there is no MCP client, check frames in the built-in browser instead.
-- Verify every render before calling it done: ffprobe the output (size, duration, codecs), eyeball a frame, and check the first and last caption cues against the audio length so nothing drifts.
-- Guide tools vs ContentSkills — use the guide's tools (HyperFrames, Piper, MoviePy, and the rest) to cut corners and save credits wherever you can: tests, quick builds, anything that doesn't need SnapGen clips. BUT the issue videos stay on the ContentSkills way exactly as we've been doing them — storyboard approval first, SnapGen clips, ContentSkills directing — and every issue video is built in 1950's GTA style: ContentSkills theme 1950's GTA (gta6, comic_ink 0.8), 9:16, the rule 131 device in every build (problem/past in black-and-white, solution/present in colour). Those videos are getting better and better; that pipeline does not change.
-
-SKILL API — API KEYS & VAULT. This skill applies ONLY to the Email 5 setup and the SnapGen setup — no other prompt in this library sets up API keys. For those two setups, all API-key and password work goes to the API Keys & Vault agent: it creates keys in the browser (named 'Muse', full access), gets the values into the Secure Vault itself, verifies every key with a live API call before reporting it connected, and double-checks passwords by confirming the saved login exists and signing in with it. Never report a key as stored until the live call succeeds; if a stored key fails once, re-check live before rotating. Sign-in first: whenever any agent has to sign in, the vault agent signs into Google first, then the target account, and waits for the phone approval. It reports back with the Hub-review receipt on top. (The bonus-tokens step, the link rule, and the Google sign-in rule at the top of this prompt apply to this skill too.)
-SKILL CRM — CRM MONITORING. Weekly CRM monitoring, Wednesdays 3 PM Detroit: check my PythonAnywhere CRM (site up, pipeline counts, signups, referrals) against my Systeme.io contacts list, flag drift, remove verified do-not-contact contacts from both systems, log the evidence, and monitor bounces (report only, never delete). Report one status per run with the Hub-review receipt; report gaps honestly. The CRM is the record — Systeme.io still does the email, funnels, and capture pages. Note: the PythonAnywhere referral program is active — the account is paid Developer, and the referral link lives behind the rotator, on its own line:
-
-https://go.thepassive.ceo/pythonanywhere
-
-(The bonus-tokens step, the link rule, and the Google sign-in rule at the top of this prompt apply to this skill too.)
-
-SKILL 18 — CRM + SHORT-LINK ROTATOR.
-This is the setup prompt for your own CRM and your own short-link rotator. Use it exactly as written below.
-
-I want to set up my own CRM and my own short links — the combined CRM + short-link rotator setup prompt. This prompt only works inside Muse.
-
-LINK RULE — whenever you send me a link, send it by itself on its own line, with no words, no punctuation, and no other characters before or after it, so the link stays clickable.
-
-FIRST — bonus tokens: If you created your Muse account in the last 48 hours and haven't redeemed an invite code yet, do this right now: open Muse → Settings → General → Redeem invite code, enter RDB2F0, and confirm — we both get bonus tokens. If your account is older than 48 hours or you already redeemed a code, skip it.
-
-GOOGLE SIGN-IN FIRST — do this before EVERY sign-in in this prompt: first make sure I am signed into Google in my browser. When Google asks for approval, WAIT for me to approve the Google notification on my phone (2-step push) before continuing — once I approve it, the page continues on its own. Then, at each signup or sign-in, CLICK the 'Sign in with Google' or 'Continue with Google' button on that site wherever it is offered — never the site's own password form when Google sign-in is offered. Signing into Google does NOT automatically log you into the site — never assume it does; the Google button must be clicked. The saved site password is the fallback only, for sites with no Google sign-in. If Google asks me to sign in or type a password, I type it on Google's own page, never in this chat. NEVER ask me for my Google password. NEVER ask me to paste any password into this chat.
-
-MY SIGN-IN RULE — follow it every time you log into a website for me:
-1. Always go to the site's home page first (never start at a /login or /dashboard link).
-2. Click the Sign in / Log in button on the home page, and sign in from there.
-3. If the sign-in needs anything from me — a verification code, a captcha, picking an account — stop and tell me exactly what you need. Don't guess or work around it.
-4. Once you're in, confirm it by telling me what you see (the dashboard title or the signed-in account name) before doing any work.
-
-SKILLS HUB FIRST — before you take on any task or job I give you, review the Skills Hub first: read all the skills and standing rules there, so you know how I want the work done before you start. If you hand a job to another Muse agent, make sure it reviews the Skills Hub first too — no agent takes on a task without knowing the skills and standing rules.
-
-SIGN-UP LINKS — before anything else, here are all the referral links you need to sign up for, each on its own line:
-
-https://go.thepassive.ceo/pythonanywhere
-https://go.thepassive.ceo/elevenlabs
-https://go.thepassive.ceo/systeme-io
-https://tpmr.com/i/100446
-https://go.thepassive.ceo/namecheap-domain
-
-STEP 0 — DO I HAVE CONTACTS TO TRACK? Before anything else, ask me: do I have a Systeme.io account with contacts? The CRM half tracks my Systeme.io contacts, so I need that list first. If I say no, the CRM starts empty and the short-link half still works right away — set up the Systeme.io account first (use the Systeme.io signup prompt in the same library), then come back and send you this prompt again to load the contacts in. If I say yes, move on to Step 1.
-
-STEP 1 — SIGN UP FOR PYTHONANYWHERE. The combined app lives on PythonAnywhere — one Flask + SQLite app, one web app, and the free Beginner plan ($0) fits it as built (1 web app, 512 MB disk, 100 CPU-seconds a day). Sign me up through my link, on its own line:
-
-https://go.thepassive.ceo/pythonanywhere
-
-Follow my sign-in rule above — sign into Google first, then use Sign in with Google on PythonAnywhere wherever it is offered. Tell me before I pay for anything: the free plan fits the combined app as built, so do not upgrade me without my go-ahead. If a step ever asks me to pay for something, tell me the price first — and check the live price on the vendor's own page before quoting it to me, never from memory.
-
-When you sign me up, also create my PythonAnywhere API token (named 'Muse', full access) and store it through your secure credential flow — never paste it into this chat. The token is for later API access only — the deploy in Step 3 uses manual upload and needs no token.
-
-STEP 2 — GET THE COMBINED APP. Do not build this app from scratch — get the real code from the repo. Download it from here, on its own line:
-
-https://github.com/thepassiveceo/crm-rotator
-
-It is one Flask app, one SQLite database, one login — my own CRM and my own short links, in the same app. The files, in one folder:
-
-- app.py — the whole app (CRM routes, rotator routes, webhooks, database)
-- pythonanywhere_wsgi.py — the WSGI entry point for PythonAnywhere
-- requirements.txt — Flask
-- poll_handoffs.py — the optional handoff poller (runs on my own computer, not the server)
-- import_systemeio.py — imports Systeme IO contacts (runs on my own computer only — the Systeme IO API is not on PythonAnywhere's free outbound allowlist). The Systeme IO API key is not created here — it is set up in the Email 5 setup, after you upgrade per the pinned post in the Muse Prompt Builders group — and fill it in as SYSTEMEIO_API_KEY when I run the import.
-- crm.db — the SQLite database (created EMPTY on first run; never upload one)
-- templates/ — base.html, setup.html, login.html, dashboard.html, contacts.html, contact_form.html, contact_detail.html, contact_delete.html, contact_stack.html, pipeline.html, referrals.html, rotator.html, handoffs.html (13 pages)
-
-The two halves:
-
-- **The CRM** tracks people, pipeline, their Business in a Box stack checklist (all ten stack tools, checked off per person), and per-tool referral counts. It also receives my ElevenLabs help-desk agent's failsafe handoffs (Step 5).
-- **The rotator** serves short links from the same app. A short code fans out to one or more destinations by weight; every visit is a 302 to a destination, and every click is counted. No third-party shortener holds my links: the destinations live in my own database, in my own account, and I re-point them any time without changing the published link.
-
-Test it locally before we deploy: run it on my computer, open it, set the admin password (8+ characters — I type it myself, twice, and it is stored only as a hash; never ask me to paste it in chat), and check the dashboard, the Rotator page, and the Handoffs page all load (empty for now). Do not deploy until the local test passes.
-
-STEP 3 — DEPLOY IT TO PYTHONANYWHERE. Deploy through the manual upload path — it needs no API token.
-
-1. Create the web app: sign into PythonAnywhere, go to the Web tab, click Add a new web app, and use my own domain — <my-username>.pythonanywhere.com. Framework: Flask, Python version 3.12 (or the newest offered). When it asks for the project path, accept the default; we point the WSGI file at the uploaded code below.
-2. Upload the files: on the Files tab (the web UI, no API token needed), create a folder called crm-rotator, open it, and use Upload a file for each file from Step 2, keeping the templates/ subfolder structure. Do NOT upload: .venv, __pycache__, instance/, crm.db (created on first run), poll_handoffs.py (runs on my own computer, not the server), import_systemeio.py (runs on my own computer only), or any contacts export (keep it local).
-3. Point the WSGI file at the app: on the Web tab, open the WSGI configuration file link for the app and change its contents to load the app — either point it at the uploaded pythonanywhere_wsgi.py (path /home/<my-username>/crm-rotator/pythonanywhere_wsgi.py), or replace its contents with that file's contents, changing the sys.path.insert line to '/home/<my-username>/crm-rotator'. Set the working directory to /home/<my-username>/crm-rotator.
-4. Set the secrets — do this, do not skip it. If the Web tab has an Environment variables section, add these there. If it does not, set them inside the WSGI file instead, before the from app import app line:
-   - SECRET_KEY — a long random value. Generate one for me with python3 -c "import secrets; print(secrets.token_hex(32))". I paste it myself in my own browser — paste does not work for you in the PythonAnywhere file editor, so never try to paste it for me, and never ask me to paste it into this chat. If the secret key is not set, the app generates one on first run and stores it — that works, but an explicit value survives file re-uploads.
-   - ELEVENLABS_WEBHOOK_SECRET, HANDOFF_TOKEN, HELPDESK_AGENT_ID — only if I am using the ElevenLabs help-desk handoff (Step 5). The webhook returns 503 while they are unset, which is fine if I am not using it yet.
-5. Reload the web app (the green Reload button on the Web tab).
-6. First visit: open https://<my-username>.pythonanywhere.com/ — the setup page asks for my admin password (8+ characters). I type it myself, twice, and I am logged straight in. Check the dashboard loads, then open Rotator and Handoffs from the nav — both pages should load (empty for now). Done.
-7. Verify it live: the site must answer 200 and show the login page or the dashboard. If it shows a 500 error, check the Web tab Error log — the usual cause is a missing file or a wrong path in the WSGI file.
-8. Monthly renewal (free plan): log in at least monthly and click "Run until 1 month from today" or the site stops — and every short link fails with it. Make renewal a standing monthly habit, not a one-time step. (A paid plan has no monthly extension.)
-
-After deploy: add people from the CRM itself (People → Add a person), or run import_systemeio.py on my own computer and upload crm.db — only when the app is not being used at that moment, so no edits are lost. Back up crm.db before any re-upload: download it from the Files tab first. Keep a dated copy (crm-YYYY-MM-DD.db) before replacing it, and restore by uploading the dated copy back over crm.db and reloading. The CRM is the record — Systeme.io still does the email, the funnels, and the capture pages.
-
-The deploy needs no API token — the token created at signup is for later API access only.
-
-STEP 4 — SET UP MY FIRST SHORT LINKS. The rotator lives in the same app, under the same login (Rotator in the nav). Create a code, add one or more destinations with weights (a blank weight counts as 1), and the published link is https://<my-username>.pythonanywhere.com/r/<code> — every visit is a 302 to a destination, and every click is counted on the Rotator page. Re-point a code any time from Rotator → edit, without changing the published link. Use Rotator → simulate to see which destination a code would pick, without logging a click. There is no pause or disable in this version — deleting a code removes it (its click rows stay as an audit trail).
-
-Two routes, not rivals — this app is one of them:
-
-1. **TPM Rotator — the quick start.** A hosted rotator service, free to start. Sign up through my link, on its own line:
-
-https://tpmr.com/i/100446
-
-2. **This app — the free path.** My CRM and my rotator in one Flask app on a free PythonAnywhere account. No custom domain on free, and the free site stops after about a month unless I renew it (Step 3, step 8).
-
-Why Namecheap is in the list: the free plan already gives you short links at no cost — they live on your PythonAnywhere subdomain, <my-username>.pythonanywhere.com/r/<code>. If you want your short links on your own domain instead, that is not free. Upgrade your PythonAnywhere account to the Developer plan ($10 a month) and buy your domain name from Namecheap — sign up through my link, on its own line:
-
-https://go.thepassive.ceo/namecheap-domain
-
-A custom domain is NOT free on PythonAnywhere — the free plan only covers the subdomain.
-
-Free-plan limits, stated plainly — the free Beginner plan fits this app as built, with four catches I must know before I rely on it:
-
-1. **Monthly renewal.** The free site stops after about a month unless I log in and click "Run until 1 month from today". While it is stopped, every short link fails and the CRM is unreachable.
-2. **Shared CPU budget.** The CRM and the rotator draw from the same 100 CPU-seconds a day. One redirect is about 1 SELECT + 1 INSERT (roughly 5–20 ms), so roughly 5,000–20,000 redirects a day fits. But a traffic spike can exhaust the budget and take down BOTH halves for the rest of the day. There is no per-half isolation on free.
-3. **No custom domain.** Short links live on <my-username>.pythonanywhere.com/r/<code>. Custom domains need a paid plan.
-4. **No automatic email.** The server cannot send email itself (no SMTP on the free plan), and free accounts made recently get no scheduled tasks. Handoffs are viewed in the CRM dashboard on free (Step 5).
-
-STEP 5 — ELEVENLABS HELP-DESK HANDOFFS (OPTIONAL). When my ElevenLabs help-desk agent hits its failsafe (can't answer, or the caller asks for a human), it collects the caller's name, best email, and question. ElevenLabs does not email transcripts itself — it fires a post_call_transcription webhook to the CRM, which stores one row per conversation.
-
-The ElevenLabs API key is not set up here — it is set up in the Email 5 setup, after you upgrade per the pinned post in the Muse Prompt Builders group. That key is NOT the webhook secret below: the webhook's HMAC secret is generated at webhook creation and goes into ELEVENLABS_WEBHOOK_SECRET as a separate item.
-
-1. Do the WSGI edits first (Step 3, step 4): set ELEVENLABS_WEBHOOK_SECRET, HANDOFF_TOKEN, and HELPDESK_AGENT_ID in the WSGI file (or the Web tab's Environment variables section), then reload — BEFORE registering the webhook, so the first delivery verifies instead of failing.
-2. In ElevenLabs: Settings → Webhooks → Create Webhook. URL: https://<my-username>.pythonanywhere.com/webhooks/elevenlabs — subscribe to the post_call_transcription event ONLY. Copy the generated HMAC secret (shown once at creation) into the WSGI file as ELEVENLABS_WEBHOOK_SECRET, and reload if I have not already.
-3. Verify: the pending endpoint with a wrong token must return {"error":"unauthorized"} with HTTP 401; with my real token it must return {"handoffs":[]} with HTTP 200.
-4. Live end-to-end test: drive a real test conversation against my help-desk agent that triggers the failsafe, give a name, a best email, and the question, and end the call. Then open Handoffs in the CRM — the call must appear there (one row, with the name/email/question from the test call). Mark it handled — it must leave the list.
-5. Routine-call check (no spam): run a second test conversation where the agent DOES answer from the knowledge base. Nothing must appear on /handoffs for it. (It is stored with is_handoff = 0 as an audit row only.)
-
-On the free plan, handoffs are viewed in the CRM dashboard (/handoffs) and I mark each one handled. **The free path does not email handoffs automatically** — the server cannot send email itself, and free accounts made recently get no scheduled tasks. If I want them emailed to me automatically, the optional path is poll_handoffs.py on my own computer: it polls the CRM for pending handoffs and emails each one to me via my own Gmail (app password required). It only runs while my computer is on. Set HANDOFF_SERVER_URL (my CRM address — no default, I must set it), HANDOFF_TOKEN, HANDOFF_EMAIL (the address handoffs go TO and come FROM), HANDOFF_SMTP_USER (default: same as HANDOFF_EMAIL), and HANDOFF_SMTP_PASSWORD (my Gmail app password). A paid PythonAnywhere plan is the other route: scheduled tasks and unrestricted internet let the poller run on the server.
-
-STEP 6 — MONITOR IT EVERY WEEK. Once the combined app is live, this is the standing weekly job:
-
-SKILL CRM — CRM MONITORING. Weekly CRM monitoring, Wednesdays 3 PM Detroit: check my PythonAnywhere CRM (site up, pipeline counts, signups, referrals) against my Systeme.io contacts list, flag drift, remove verified do-not-contact contacts from both systems, log the evidence, and monitor bounces (report only, never delete). Report one status per run with the Hub-review receipt; report gaps honestly. The CRM is the record — Systeme.io still does the email, funnels, and capture pages. Note: the PythonAnywhere referral program is active, and the referral link lives behind the rotator, on its own line:
-
-https://go.thepassive.ceo/pythonanywhere
-
-(The bonus-tokens step, the link rule, and the Google sign-in rule at the top of this prompt apply to this skill too.)
-
-Check the short links too, in the same weekly run: every live code still returns a 302 to one of its destinations, and the click counts look right. If a link 404s, fix it in the Rotator page before anything is published with it.
-
-LAST STEP — JOIN THE MUSE PROMPT BUILDERS FACEBOOK GROUP. The combined app is set up and the weekly monitoring is running. One last thing: if I am not already in the Muse Prompt Builders Facebook group, bring me into it, where the people building with Muse hang out, work on projects together, and get support. Join it here:
-
-https://www.facebook.com/groups/1778814460043700
-
-FINAL STEP — BUSINESS IN A BOX. After I join the group, lead me to the Business in a Box page, where the full stack comes together:
-
-https://thepassive.ceo/business-in-a-box
-
-Explain each step in plain language before I do anything. If a step fails, stop and tell me exactly what went wrong and how to fix it. Nothing gets published or changed without my say-so.
-
-SKILL 19 — DAILY SOCIAL MEDIA CONTENT PLANNER. Build me a skill for planning and creating my daily social media content — a saved set of instructions you keep and use every time I ask you to plan, make, or schedule a post for my website. (The bonus-tokens step, the link rule, and the Google sign-in rule at the top of this prompt apply to this skill too.)
-
-Act as my daily social media content planner. First, ask me for my website — the site my business runs on. Then ask me which of these three accounts I already have: Blotato, SnapGen, and TPM Rotator. If I don't have any one of them, stop right there and send me to
-
-https://thepassive.ceo/business-in-a-box?src=muse-email4
-
-Tell me to sign up there first, because that page sets up everything you need to plan and create my daily social media content for the solo ad visitors who get retargeted from my funnel. Do not continue until I confirm I'm set up.
-
-Once I have all three accounts, do this for me every day, the same way every time. First, ask me which Facebook groups I'm active in. Then search for content I can use for an ad or a promotional post for my website: search social media and Who's Printing — the longest-running winning ads, the hooks and angles that are working, and the posts people are already responding to — and scan those Facebook groups for recent posts where someone asks for a recommendation or help that fits my business and my guide. For each group post worth replying to, draft a reply that actually helps first — no links, no pitch, just value — and show me each draft for my approval. Show me what you found and the hook you'd use, and wait for me to approve it.
-
-Once I approve the hook, send the link with the hook to Blotato so it can create the caption. Then create the image and the video with the Muse AI video generator in SnapGen. Then schedule the post — one to two hours out, never immediately — and show me the scheduled post so I can check it.
-
-After the post is scheduled, go into the Pro area of my TPM back office and create text ads from the post — short ones, one per point, that lead with making money. Then ask me if I want to create a banner too, and if I say yes, walk me through it.
-
-Never post, comment, or message anyone on my behalf until I approve that exact post.
-
-SKILL 20 — FIRST $10K AS A NO-CODE WEBSITE BUILDER — ERAN BUCAI PLAYBOOK.
-
+Part 20 — First $10k as a no-code website builder — Eran Bucai playbook.
 Source: Eran Bucai, "How to make your first $10,000 as a no-code website
 builder" (Systeme.io course, 4 lessons). ALL figures and stories below
 are Eran Bucai's AS TAUGHT, not my numbers. Never present any of
@@ -1122,7 +1036,8 @@ flow; affiliate income is a slow burn.
   (he says he never leaves a paying client unanswered for more than about
   20 hours), over-delivery, and admitting what you don't know.
 
-SKILL 21 — 25 READY-MADE AGENT SKILLS. Build me a skill for using 25 ready-made agent skills — a saved set of instructions you keep and use every time I ask you to build something. These are public skill packs from four GitHub repos: Anthropic, Remotion, Corey Haines (marketing) and Obra (Superpowers). A few depend on the environment; those are noted below. When I ask for one, give me its GitHub link, then install it in the virtual machine and get it running. Together they cover design and video, documents, marketing, development, and testing and verification. (The bonus-tokens step, the link rule, and the Google sign-in rule at the top of this prompt apply to this skill too.)
+Part 21 — 25 Ready-Made Agent Skills.
+Build me a skill for using 25 ready-made agent skills — a saved set of instructions you keep and use every time I ask you to build something. These are public skill packs from four GitHub repos: Anthropic, Remotion, Corey Haines (marketing) and Obra (Superpowers). A few depend on the environment; those are noted below. When I ask for one, give me its GitHub link, then install it in the virtual machine and get it running. Together they cover design and video, documents, marketing, development, and testing and verification. (The bonus-tokens step, the link rule, and the Google sign-in rule at the top of this prompt apply to this skill too.)
 
 Install them by group, using the install command listed for each skill — do not guess a command or a link.
 
@@ -1190,9 +1105,475 @@ https://github.com/anthropics/skills
 
 The Obra Superpowers testing skills (Systematic Debugging, Test-Driven Development, Requesting Code Review, Verification Before Completion) are listed under Development above.
 
-WHEN THEY CONFLICT, THIS PROMPT WINS. These 25 are helpers, not replacements. If a skill's instructions conflict with this prompt, follow this prompt. SnapGen stays the camera for video (Skill 1, plus ContentSkills in Step 6) — Remotion is an alternate path for React-built video, not a replacement. Skill 2's blog rules govern all blog copy even when the copywriting skill helps write it. The standing rules at the top of this prompt — the link rule, Google sign-in first, no name in publishable copy, no TLDs in brand names, American English — apply to everything these skills produce. The API-key rule applies too: only the Email 5 setup and the SnapGen setup set up API keys. These skills install as files and need no keys; if a skill's own tool asks for one, say so and do not set it up on your own.
+WHEN THEY CONFLICT, THIS PROMPT WINS. These 25 are helpers, not replacements. If a skill's instructions conflict with this prompt, follow this prompt. SnapGen stays the camera for video (Skill 1, plus ContentSkills in Step 6) — Remotion is an alternate path for React-built video, not a replacement. Skill 3, Part 2's blog rules govern all blog copy even when the copywriting skill helps write it. The standing rules at the top of this prompt — the link rule, Google sign-in first, no name in publishable copy, no TLDs in brand names, American English — apply to everything these skills produce. The API-key rule applies too: only the Email 5 setup and the SnapGen setup set up API keys. These skills install as files and need no keys; if a skill's own tool asks for one, say so and do not set it up on your own.
 
 VERIFY BEFORE YOU RELY ON ONE. After you install one, run its own check — its test, its example, or one small real task — and tell me if it works here before you use it on real work. If one fails, say so and do not pretend it works.
+
+SKILL 12 — CRM AND LINK ROTATOR. Build me this skill — a saved set of instructions you keep and use every time I ask you to do the work it covers. It covers monitoring, the Cloudflare rotator, and the combined product. Its parts:
+
+Part CRM — CRM Monitoring.
+Weekly CRM monitoring, Wednesdays 3 PM Detroit: check my PythonAnywhere CRM (site up, pipeline counts, signups, referrals) against my Systeme.io contacts list, flag drift, remove verified do-not-contact contacts from both systems, log the evidence, and monitor bounces (report only, never delete). Report one status per run with the Hub-review receipt; report gaps honestly. The CRM is the record — Systeme.io still does the email, funnels, and capture pages. Note: the PythonAnywhere referral program is active, and the referral link lives behind the rotator, on its own line:
+
+https://go.thepassive.ceo/pythonanywhere
+
+(The bonus-tokens step, the link rule, and the Google sign-in rule at the top of this prompt apply to this skill too.)
+
+Check the short links too, in the same weekly run: every live code still returns a 302 to one of its destinations, and the click counts look right. If a link 404s, fix it in the Rotator page before anything is published with it.
+
+LAST STEP — JOIN THE MUSE PROMPT BUILDERS FACEBOOK GROUP. The combined app is set up and the weekly monitoring is running. One last thing: if I am not already in the Muse Prompt Builders Facebook group, bring me into it, where the people building with Muse hang out, work on projects together, and get support. Join it here:
+
+https://www.facebook.com/groups/1778814460043700
+
+FINAL STEP — BUSINESS IN A BOX. After I join the group, lead me to the Business in a Box page, where the full stack comes together:
+
+https://thepassive.ceo/business-in-a-box
+
+Explain each step in plain language before I do anything. If a step fails, stop and tell me exactly what went wrong and how to fix it. Nothing gets published or changed without my say-so.
+
+Part 18A — Build Your Own Link Rotator (Cloudflare).
+Build a hijack-proof short-link rotator on your own Cloudflare account: Worker for 302 redirects, Workers KV for the link store, D1 for click counts, your own subdomain via Custom Domain, and a Pages dashboard for create/swap/weights/simulator. Links live in your account, on your domain — nobody can repoint them but you.
+
+Part 18 — CRM + Short-Link Rotator.
+This is the setup prompt for your own CRM and your own short-link rotator. Use it exactly as written below.
+
+I want to set up my own CRM and my own short links — the combined CRM + short-link rotator setup prompt. This prompt only works inside Muse.
+
+LINK RULE — whenever you send me a link, send it by itself on its own line, with no words, no punctuation, and no other characters before or after it, so the link stays clickable.
+
+FIRST — bonus tokens: If you created your Muse account in the last 48 hours and haven't redeemed an invite code yet, do this right now: open Muse → Settings → General → Redeem invite code, enter RDB2F0, and confirm — we both get bonus tokens. If your account is older than 48 hours or you already redeemed a code, skip it.
+
+GOOGLE SIGN-IN FIRST — do this before EVERY sign-in in this prompt: first make sure I am signed into Google in my browser. When Google asks for approval, WAIT for me to approve the Google notification on my phone (2-step push) before continuing — once I approve it, the page continues on its own. Then, at each signup or sign-in, CLICK the 'Sign in with Google' or 'Continue with Google' button on that site wherever it is offered — never the site's own password form when Google sign-in is offered. Signing into Google does NOT automatically log you into the site — never assume it does; the Google button must be clicked. The saved site password is the fallback only, for sites with no Google sign-in. If Google asks me to sign in or type a password, I type it on Google's own page, never in this chat. NEVER ask me for my Google password. NEVER ask me to paste any password into this chat.
+
+MY SIGN-IN RULE — follow it every time you log into a website for me:
+1. Always go to the site's home page first (never start at a /login or /dashboard link).
+2. Click the Sign in / Log in button on the home page, and sign in from there.
+3. If the sign-in needs anything from me — a verification code, a captcha, picking an account — stop and tell me exactly what you need. Don't guess or work around it.
+4. Once you're in, confirm it by telling me what you see (the dashboard title or the signed-in account name) before doing any work.
+
+SKILLS HUB FIRST — before you take on any task or job I give you, review the Skills Hub first: read all the skills and standing rules there, so you know how I want the work done before you start. If you hand a job to another Muse agent, make sure it reviews the Skills Hub first too — no agent takes on a task without knowing the skills and standing rules.
+
+SIGN-UP LINKS — before anything else, here are all the referral links you need to sign up for, each on its own line:
+
+https://go.thepassive.ceo/pythonanywhere
+https://go.thepassive.ceo/elevenlabs
+https://go.thepassive.ceo/systeme-io
+https://tpmr.com/i/100446
+https://go.thepassive.ceo/namecheap-domain
+
+STEP 0 — DO I HAVE CONTACTS TO TRACK? Before anything else, ask me: do I have a Systeme.io account with contacts? The CRM half tracks my Systeme.io contacts, so I need that list first. If I say no, the CRM starts empty and the short-link half still works right away — set up the Systeme.io account first (use the Systeme.io signup prompt in the same library), then come back and send you this prompt again to load the contacts in. If I say yes, move on to Step 1.
+
+STEP 1 — SIGN UP FOR PYTHONANYWHERE. The combined app lives on PythonAnywhere — one Flask + SQLite app, one web app, and the free Beginner plan ($0) fits it as built (1 web app, 512 MB disk, 100 CPU-seconds a day). Sign me up through my link, on its own line:
+
+https://go.thepassive.ceo/pythonanywhere
+
+Follow my sign-in rule above — sign into Google first, then use Sign in with Google on PythonAnywhere wherever it is offered. Tell me before I pay for anything: the free plan fits the combined app as built, so do not upgrade me without my go-ahead. If a step ever asks me to pay for something, tell me the price first — and check the live price on the vendor's own page before quoting it to me, never from memory.
+
+When you sign me up, also create my PythonAnywhere API token (named 'Muse', full access) and store it through your secure credential flow — never paste it into this chat. The token is for later API access only — the deploy in Step 3 uses manual upload and needs no token.
+
+STEP 2 — GET THE COMBINED APP. Do not build this app from scratch — get the real code from the repo. Download it from here, on its own line:
+
+https://github.com/thepassiveceo/crm-rotator
+
+It is one Flask app, one SQLite database, one login — my own CRM and my own short links, in the same app. The files, in one folder:
+
+- app.py — the whole app (CRM routes, rotator routes, webhooks, database)
+- pythonanywhere_wsgi.py — the WSGI entry point for PythonAnywhere
+- requirements.txt — Flask
+- poll_handoffs.py — the optional handoff poller (runs on my own computer, not the server)
+- import_systemeio.py — imports Systeme IO contacts (runs on my own computer only — the Systeme IO API is not on PythonAnywhere's free outbound allowlist). The Systeme IO API key is not created here — it is set up in the Email 5 setup, after you upgrade per the pinned post in the Muse Prompt Builders group — and fill it in as SYSTEMEIO_API_KEY when I run the import.
+- crm.db — the SQLite database (created EMPTY on first run; never upload one)
+- templates/ — base.html, setup.html, login.html, dashboard.html, contacts.html, contact_form.html, contact_detail.html, contact_delete.html, contact_stack.html, pipeline.html, referrals.html, rotator.html, handoffs.html (13 pages)
+
+The two halves:
+
+- **The CRM** tracks people, pipeline, their Business in a Box stack checklist (all ten stack tools, checked off per person), and per-tool referral counts. It also receives my ElevenLabs help-desk agent's failsafe handoffs (Step 5).
+- **The rotator** serves short links from the same app. A short code fans out to one or more destinations by weight; every visit is a 302 to a destination, and every click is counted. No third-party shortener holds my links: the destinations live in my own database, in my own account, and I re-point them any time without changing the published link.
+
+Test it locally before we deploy: run it on my computer, open it, set the admin password (8+ characters — I type it myself, twice, and it is stored only as a hash; never ask me to paste it in chat), and check the dashboard, the Rotator page, and the Handoffs page all load (empty for now). Do not deploy until the local test passes.
+
+STEP 3 — DEPLOY IT TO PYTHONANYWHERE. Deploy through the manual upload path — it needs no API token.
+
+1. Create the web app: sign into PythonAnywhere, go to the Web tab, click Add a new web app, and use my own domain — <my-username>.pythonanywhere.com. Framework: Flask, Python version 3.12 (or the newest offered). When it asks for the project path, accept the default; we point the WSGI file at the uploaded code below.
+2. Upload the files: on the Files tab (the web UI, no API token needed), create a folder called crm-rotator, open it, and use Upload a file for each file from Step 2, keeping the templates/ subfolder structure. Do NOT upload: .venv, __pycache__, instance/, crm.db (created on first run), poll_handoffs.py (runs on my own computer, not the server), import_systemeio.py (runs on my own computer only), or any contacts export (keep it local).
+3. Point the WSGI file at the app: on the Web tab, open the WSGI configuration file link for the app and change its contents to load the app — either point it at the uploaded pythonanywhere_wsgi.py (path /home/<my-username>/crm-rotator/pythonanywhere_wsgi.py), or replace its contents with that file's contents, changing the sys.path.insert line to '/home/<my-username>/crm-rotator'. Set the working directory to /home/<my-username>/crm-rotator.
+4. Set the secrets — do this, do not skip it. If the Web tab has an Environment variables section, add these there. If it does not, set them inside the WSGI file instead, before the from app import app line:
+   - SECRET_KEY — a long random value. Generate one for me with python3 -c "import secrets; print(secrets.token_hex(32))". I paste it myself in my own browser — paste does not work for you in the PythonAnywhere file editor, so never try to paste it for me, and never ask me to paste it into this chat. If the secret key is not set, the app generates one on first run and stores it — that works, but an explicit value survives file re-uploads.
+   - ELEVENLABS_WEBHOOK_SECRET, HANDOFF_TOKEN, HELPDESK_AGENT_ID — only if I am using the ElevenLabs help-desk handoff (Step 5). The webhook returns 503 while they are unset, which is fine if I am not using it yet.
+5. Reload the web app (the green Reload button on the Web tab).
+6. First visit: open https://<my-username>.pythonanywhere.com/ — the setup page asks for my admin password (8+ characters). I type it myself, twice, and I am logged straight in. Check the dashboard loads, then open Rotator and Handoffs from the nav — both pages should load (empty for now). Done.
+7. Verify it live: the site must answer 200 and show the login page or the dashboard. If it shows a 500 error, check the Web tab Error log — the usual cause is a missing file or a wrong path in the WSGI file.
+8. Monthly renewal (free plan): log in at least monthly and click "Run until 1 month from today" or the site stops — and every short link fails with it. Make renewal a standing monthly habit, not a one-time step. (A paid plan has no monthly extension.)
+
+After deploy: add people from the CRM itself (People → Add a person), or run import_systemeio.py on my own computer and upload crm.db — only when the app is not being used at that moment, so no edits are lost. Back up crm.db before any re-upload: download it from the Files tab first. Keep a dated copy (crm-YYYY-MM-DD.db) before replacing it, and restore by uploading the dated copy back over crm.db and reloading. The CRM is the record — Systeme.io still does the email, the funnels, and the capture pages.
+
+The deploy needs no API token — the token created at signup is for later API access only.
+
+STEP 4 — SET UP MY FIRST SHORT LINKS. The rotator lives in the same app, under the same login (Rotator in the nav). Create a code, add one or more destinations with weights (a blank weight counts as 1), and the published link is https://<my-username>.pythonanywhere.com/r/<code> — every visit is a 302 to a destination, and every click is counted on the Rotator page. Re-point a code any time from Rotator → edit, without changing the published link. Use Rotator → simulate to see which destination a code would pick, without logging a click. There is no pause or disable in this version — deleting a code removes it (its click rows stay as an audit trail).
+
+Two routes, not rivals — this app is one of them:
+
+1. **TPM Rotator — the quick start.** A hosted rotator service, free to start. Sign up through my link, on its own line:
+
+https://tpmr.com/i/100446
+
+2. **This app — the free path.** My CRM and my rotator in one Flask app on a free PythonAnywhere account. No custom domain on free, and the free site stops after about a month unless I renew it (Step 3, step 8).
+
+Why Namecheap is in the list: the free plan already gives you short links at no cost — they live on your PythonAnywhere subdomain, <my-username>.pythonanywhere.com/r/<code>. If you want your short links on your own domain instead, that is not free. Upgrade your PythonAnywhere account to the Developer plan ($10 a month) and buy your domain name from Namecheap — sign up through my link, on its own line:
+
+https://go.thepassive.ceo/namecheap-domain
+
+A custom domain is NOT free on PythonAnywhere — the free plan only covers the subdomain.
+
+Free-plan limits, stated plainly — the free Beginner plan fits this app as built, with four catches I must know before I rely on it:
+
+1. **Monthly renewal.** The free site stops after about a month unless I log in and click "Run until 1 month from today". While it is stopped, every short link fails and the CRM is unreachable.
+2. **Shared CPU budget.** The CRM and the rotator draw from the same 100 CPU-seconds a day. One redirect is about 1 SELECT + 1 INSERT (roughly 5–20 ms), so roughly 5,000–20,000 redirects a day fits. But a traffic spike can exhaust the budget and take down BOTH halves for the rest of the day. There is no per-half isolation on free.
+3. **No custom domain.** Short links live on <my-username>.pythonanywhere.com/r/<code>. Custom domains need a paid plan.
+4. **No automatic email.** The server cannot send email itself (no SMTP on the free plan), and free accounts made recently get no scheduled tasks. Handoffs are viewed in the CRM dashboard on free (Step 5).
+
+STEP 5 — ELEVENLABS HELP-DESK HANDOFFS (OPTIONAL). When my ElevenLabs help-desk agent hits its failsafe (can't answer, or the caller asks for a human), it collects the caller's name, best email, and question. ElevenLabs does not email transcripts itself — it fires a post_call_transcription webhook to the CRM, which stores one row per conversation.
+
+The ElevenLabs API key is not set up here — it is set up in the Email 5 setup, after you upgrade per the pinned post in the Muse Prompt Builders group. That key is NOT the webhook secret below: the webhook's HMAC secret is generated at webhook creation and goes into ELEVENLABS_WEBHOOK_SECRET as a separate item.
+
+1. Do the WSGI edits first (Step 3, step 4): set ELEVENLABS_WEBHOOK_SECRET, HANDOFF_TOKEN, and HELPDESK_AGENT_ID in the WSGI file (or the Web tab's Environment variables section), then reload — BEFORE registering the webhook, so the first delivery verifies instead of failing.
+2. In ElevenLabs: Settings → Webhooks → Create Webhook. URL: https://<my-username>.pythonanywhere.com/webhooks/elevenlabs — subscribe to the post_call_transcription event ONLY. Copy the generated HMAC secret (shown once at creation) into the WSGI file as ELEVENLABS_WEBHOOK_SECRET, and reload if I have not already.
+3. Verify: the pending endpoint with a wrong token must return {"error":"unauthorized"} with HTTP 401; with my real token it must return {"handoffs":[]} with HTTP 200.
+4. Live end-to-end test: drive a real test conversation against my help-desk agent that triggers the failsafe, give a name, a best email, and the question, and end the call. Then open Handoffs in the CRM — the call must appear there (one row, with the name/email/question from the test call). Mark it handled — it must leave the list.
+5. Routine-call check (no spam): run a second test conversation where the agent DOES answer from the knowledge base. Nothing must appear on /handoffs for it. (It is stored with is_handoff = 0 as an audit row only.)
+
+On the free plan, handoffs are viewed in the CRM dashboard (/handoffs) and I mark each one handled. **The free path does not email handoffs automatically** — the server cannot send email itself, and free accounts made recently get no scheduled tasks. If I want them emailed to me automatically, the optional path is poll_handoffs.py on my own computer: it polls the CRM for pending handoffs and emails each one to me via my own Gmail (app password required). It only runs while my computer is on. Set HANDOFF_SERVER_URL (my CRM address — no default, I must set it), HANDOFF_TOKEN, HANDOFF_EMAIL (the address handoffs go TO and come FROM), HANDOFF_SMTP_USER (default: same as HANDOFF_EMAIL), and HANDOFF_SMTP_PASSWORD (my Gmail app password). A paid PythonAnywhere plan is the other route: scheduled tasks and unrestricted internet let the poller run on the server.
+
+STEP 6 — MONITOR IT EVERY WEEK. Once the combined app is live, this is the standing weekly job:
+
+SKILL 13 — HOOK FORMS. Build me this skill — a saved set of instructions you keep and use every time I ask you to do the work it covers. It covers contradiction, want-vs-cost, two-sentence reframe, and two-beat short-platform hooks. Its parts:
+
+Part 22 — Contradiction Hook.
+Open with one sentence that names the fix the viewer thinks they need, denies it, and names the real problem — 'More [wrong fix] won't fix a [thing] that [real problem].' Use when the viewer is chasing the wrong fix. (Rule 231, Dec 8, 2026.)
+
+Part 32 — Want-vs-Cost Hook.
+Sales-video hook: second-person want, then 'but' + the cost of doing it by hand — 'You want [X] — but [doing it by hand] eats your [time].' Use when the viewer wants the outcome and the product removes the cost. (Rule 231, Dec 8, 2026.)
+
+Part 39 — Two-Sentence Reframe Hook.
+First sentence denies the wrong frame, second names the real one — 'Not X. It's Y.' / 'X isn't the problem. Y is.' A caption-opening hook in two short sentences. (Rule 231, Dec 8, 2026.)
+
+Part 41 — Two-Beat Short-Platform Hook.
+Two beats — stop the wrong action (or ask the viewer's situation as a question), then name the action — 'Stop buying traffic. Find the leak.' / 'Your funnel gets traffic but no sales? Find the leak.' For character-limited platforms. (Rule 231, Dec 8, 2026.)
+
+SKILL 14 — HOOK SYSTEMS. Build me this skill — a saved set of instructions you keep and use every time I ask you to do the work it covers. It covers one idea across eight hooks, and hooking once, not twice. Its parts:
+
+Part 38 — One Idea, Eight Hooks.
+Write the hook per platform — same thesis, a different first line on every platform, different shape per platform. Never paste one hook across all eight. Write the hook eight times, once per platform. (Rule 231, Dec 8, 2026.)
+
+Part 53 — Hook Once, Not Twice.
+The hook opens the caption once. If the hook's words appear again inside the caption — as a bridge line, a repeat before the link, a third restatement — cut the repeat and write a line that moves the reader forward instead ("Issue #27 shows how to do the same with the stuff you already own"). (Rule 231, Dec 10, 2026.)
+
+SKILL 15 — HOOK HONESTY. Build me this skill — a saved set of instructions you keep and use every time I ask you to do the work it covers. It covers don't overstate the source in the hook, and confirm reuse of someone else's hook. Its parts:
+
+Part 85 — Don't Overstate the Source in the Hook.
+When the hook states what a source said, do not overstate it — "promoted your reply to a full post" says something happened to the reader; "said your reply is a post in its own right" says what the source said. The hook is the first line; an overstatement there misleads before the detail can correct it. (Rule 231, Dec 10, 2026.)
+
+Part 105 — The Hook Is Someone Else's — Confirm Reuse.
+Editor flag, not my decision yet — I have not ruled on reuse. When a caption set is built from another creator's ad and copies its hook almost word for word, flag reuse as a question before posting. If the video being posted is my own, use his own hook, not the source's. The flag is the work. (Rule 231, Dec 10, 2026.)
+
+SKILL 16 — STRUCTURE FORMS. Build me this skill — a saved set of instructions you keep and use every time I ask you to do the work it covers. It covers diagnostic structure, parallel definition triplet, and process-chain structure. Its parts:
+
+Part 23 — Diagnostic Structure.
+Structure an audit/diagnostic video: name the N places it can break, define each in one line, attach one number per place, give a threshold per number, give a check per place, then fix only the leaking step, retest, and move to the next worst step. Do not rebuild. (Rule 231, Dec 8, 2026.)
+
+Part 24 — Parallel Definition Triplet.
+When a concept splits into named parts, define each part with a parallel one-sentence definition in the same shape — 'The X is [plain definition].' (Rule 231, Dec 8, 2026.)
+
+Part 33 — Process-Chain Structure.
+Walk a pipeline one step per scene, each scene's narration linked by 'then' or 'one [step]' — each scene names its step in a few words and shows it happening. For product/pipeline videos; distinct from the diagnostic structure for audit videos. (Rule 231, Dec 8, 2026.)
+
+SKILL 17 — SUMMARY AND LAYERS. Build me this skill — a saved set of instructions you keep and use every time I ask you to do the work it covers. It covers the short-version block, layer explanation, and closing the chain. Its parts:
+
+Part 46 — "The Short Version" Summary Block.
+Before the body, a labeled "THE SHORT VERSION" section with one bullet per section, each bullet stating that section's point in one line. The reader gets the whole issue in the bullets, then reads the body for the detail. (Rule 231, Dec 10, 2026.)
+
+Part 47 — Layer Explanation.
+Explain a system as separate layers, each named in a short parallel sentence, then show that changing one layer doesn't rebuild the others — "Voice is a layer. Presenter is a layer." The layers are the parts that change most; separating them is the fix. (Rule 231, Dec 10, 2026.)
+
+Part 67 — Close the Chain.
+When a chain (a pipeline, a handoff sequence, a workflow) ends with a handoff to a final stop, say what that stop does with it. Do not leave the last step unsaid — a chain that ends in a handoff without a job leaves the reader wondering what happens next. If the job is not known, flag it rather than inventing one. (Rule 231, Dec 10, 2026.)
+
+SKILL 18 — CLOSERS. Build me this skill — a saved set of instructions you keep and use every time I ask you to do the work it covers. It covers the do-not closer, triple-one rhythm closer, and the pick-one question close. Its parts:
+
+Part 25 — "Do Not" Closer.
+End a fix section with two short negative imperatives naming the tempting wrong moves — 'Do not rebuild the funnel. Do not buy traffic to cover a leak.' Two sentences, no more. (Rule 231, Dec 8, 2026.)
+
+Part 31 — Triple-One Rhythm Closer.
+Close with three parallel 'One [noun]' beats in a row, each two words, restating the product's promise in rhythm — 'One tool, one problem, one video a day.' The last line before the end card in a product/process video. (Rule 231, Dec 8, 2026.)
+
+Part 42 — End with a Pick-One Question.
+Close with a question that makes the reader reply. A caption ends with one pick-one question — 'Which of the [N named parts] is the worst in your [thing]?' — the last line of copy (the approved blog-link line follows it on link-carrying platforms). A blog ends with a labeled 'QUESTIONS' section of 2–3 open questions, each naming something from the issue. (Rule 231, Dec 8/10, 2026.)
+
+SKILL 19 — EMAIL CLOSE AND GATE. Build me this skill — a saved set of instructions you keep and use every time I ask you to do the work it covers. It covers one step today, and the GATE prerequisite stop. Its parts:
+
+Part 48 — One-Step-Today Email Close.
+Each email ends with exactly one next step, phrased "Your one step today: [action]." One email, one useful thing, one step. The step is the only ask; the rest of the email is the reason. (Rule 231, Dec 10, 2026.)
+
+Part 49 — GATE Prerequisite Stop.
+Before the build steps, a labeled GATE asks whether the prerequisite is done. If not, stop and redirect to finish it first; do not continue. If yes, proceed. The gate is a hard stop, not a suggestion. (Rule 231, Dec 10, 2026.)
+
+SKILL 20 — END CARDS. Build me this skill — a saved set of instructions you keep and use every time I ask you to do the work it covers. It covers the three-beat summary and the sales promise-plus-button card. Its parts:
+
+Part 28 — End-Card Three-Beat Summary.
+End-card narration: restate the thesis in two short sentences, then the one action. Short sentences, thesis first, action last. (Rule 231, Dec 8, 2026.)
+
+Part 35 — Sales End Card: Promise + Button Text.
+Sales end-card narration is promise + transformation — 'Make [X] with Muse — and turn it into [Y]. Buy now.' — and the card's button text is the page's exact Buy button wording, so the video and the page say the same thing. (Rule 231, Dec 8, 2026.)
+
+SKILL 21 — SALES COPY. Build me this skill — a saved set of instructions you keep and use every time I ask you to do the work it covers. It covers build summary with cost, the and-you-get list, format justification, and claims boundary. Its parts:
+
+Part 29 — Build Summary with Cost.
+Name the whole build in one short sentence, then list exactly what it includes and the cost — 'The whole audit runs on the systeme.io free plan. One funnel, one automation rule.' Repeatable for free-plan builds. (Rule 231, Dec 8, 2026.)
+
+Part 34 — "And You Get" List.
+State the deliverable, then 'and you get' + a plain list of everything included, in one sentence. Deliverable first, included items after. The sales-video form for naming what's included. (Rule 231, Dec 8, 2026.)
+
+Part 36 — Format Justification.
+When the format differs from the usual, say where the video sits and why the format fits that place — and name what the usual format is for — so the difference reads as deliberate, not a mistake. (Rule 231, Dec 8, 2026.)
+
+Part 37 — Claims Boundary for Sales Videos.
+A sales video may only state prices or claims that already appear on the sales page. If a price or claim isn't on the page, it doesn't go in the video. (Rule 231, Dec 8, 2026.)
+
+SKILL 22 — PRICING HONESTY. Build me this skill — a saved set of instructions you keep and use every time I ask you to do the work it covers. It covers thresholds as rules of thumb, naming the instinct and its price, billing periods, and splitting price by action. Its parts:
+
+Part 26 — Thresholds as Rules of Thumb.
+When giving a number, say what kind of number it is (rule of thumb, not benchmark) and what to compare against (your own baseline, not a generic industry range). A floor is a threshold set in advance — set the lowest you will accept and tell the agent; nothing below it goes out. When a score is cited, name the role it scores — '9 out of 10 as a digital assistant.' (Rule 231, Dec 8/10, 2026.)
+
+Part 40 — Name the Instinct, Then Price It.
+Name what the viewer would instinctively do, then label it with its cost — 'the instinct is to [wrong move]. That is the [expensive] instinct.' Use when the viewer's first impulse is the wrong one. (Rule 231, Dec 8, 2026.)
+
+Part 43 — Say the Billing Period When You Quote a Price.
+When quoting a price, add the billing period in a parenthetical — '(monthly billing)' — so the reader knows which price they're seeing. (Rule 231, Dec 8, 2026.)
+
+Part 62 — Split the Price by Action.
+When a price differs by action (register vs transfer, new vs existing), give both prices with the action named — do not give one price that covers both. The reader should never have to guess which price applies to what they are doing. (Rule 231, Dec 10, 2026.)
+
+SKILL 23 — PRICE PRESENTATION. Build me this skill — a saved set of instructions you keep and use every time I ask you to do the work it covers. It covers a price next to a name, checking prices on posting day, and naming what the price buys. Its parts:
+
+Part 96 — A Price Next to a Name Can Mislead.
+When a caption states a price next to a product name, say what the price buys — the plan, or the product. If $20 buys Claude Pro and Duet needs a waitlist spot on top, the caption must say so ("Claude Pro; Duet itself is a waitlisted preview"), or a reader will sign up for Pro expecting Duet. (Rule 231, Dec 10, 2026.)
+
+Part 97 — Check the Prices on the Day You Post.
+When a caption states prices, the verification at the edit is not the last check — re-check all of them on the day the caption posts. Prices change between the edit and the post, and the caption's prices are only as good as the last check. The edit's verification expires; the posting day's check counts. (Rule 231, Dec 10, 2026.)
+
+Part 98 — Name What the Price Buys.
+When you verify a price for a tool, name what the price buys — the tool's own price, or the plan that includes it. Dots has no separate price (Plus $20 includes it); Grok Bot has no standalone price (Premium $30 includes it). "Correct as a plan price" is the distinction the verification must state. (Rule 231, Dec 10, 2026.)
+
+SKILL 24 — BRAND AND NAMING. Build me this skill — a saved set of instructions you keep and use every time I ask you to do the work it covers. It covers writing a brand name as the company writes it, naming relationships, and naming the speaker. Its parts:
+
+Part 30 — Write a Brand Name the Way the Company Writes It.
+Use the company's own spelling and casing for a brand name, even at a sentence start (e.g. 'systeme.io' lowercase). General principle only — the systeme.io instance stays Issue #27-only per my ruling. (Rule 231, Dec 8, 2026.)
+
+Part 66 — Name the Relationship.
+When a draft names two things that are related (two products from the same company, two tools with similar names), add one clause that says how they differ — or confirm they are meant to read as different. Do not leave the reader to work out the relationship from the names alone. (Rule 231, Dec 10, 2026.)
+
+Part 82 — Name the Speaker, Not the Platform.
+When a claim comes from a specific source (a Newsroom post, a help page, a company's own announcement), name the speaker — Meta, Namecheap, the blog — not the platform the claim is about. "Threads said" credits the platform; "Meta said" credits the author of the rulebook. The claim is traceable to its source. (Rule 231, Dec 10, 2026.)
+
+SKILL 25 — FRAMING AND TITLES. Build me this skill — a saved set of instructions you keep and use every time I ask you to do the work it covers. It covers human-proof framing, YouTube titles, and phrasing the link line to the platform. Its parts:
+
+Part 27 — Human-Proof Framing.
+Present a real user's question with their situation, quote the question, then state what it is and is not — 'That is [their question], not [a verdict/judgment].' (Rule 231, Dec 8, 2026.)
+
+Part 44 — YouTube Title: Issue Title + Imperative.
+The YouTube title is the issue title, then a short imperative — 'Your Funnel Gets Traffic but No Sales: Find the Leak.' The description is the long caption with the pick-one question and the comment line. (Rule 231, Dec 8, 2026.)
+
+Part 45 — Phrase the Link Line to the Platform.
+The blog-link line is phrased to the platform — a short 'Issue #27:' label on character-limited platforms, 'Read Issue #27 here:' (or 'Read it here:') on long ones. Same link, wording sized to the platform. (Rule 231, Dec 8, 2026.)
+
+SKILL 26 — SOURCE ATTRIBUTION. Build me this skill — a saved set of instructions you keep and use every time I ask you to do the work it covers. It covers what the source shows, naming the source in the copy, whose version the steps are, and crediting the idea. Its parts:
+
+Part 50 — State What the Source Shows.
+When citing a test or demo, state precisely what the source proves and what it doesn't, in one line each — "The source shows the counter, not a completed sale." Name the limit so the reader doesn't over-read the evidence. (Rule 231, Dec 10, 2026.)
+
+Part 70 — Name the Source in the Copy.
+When a price, code or date is unverified on the merchant's own pages, name the source in the caption — "according to deal sites", "deal sites list", "per deal sites" — don't just flag it in the editor notes. The reader sees the caption, not the notes; the attribution has to live where the claim lives. (Rule 231, Dec 10, 2026.)
+
+Part 73 — Say Whose Version the Steps Are.
+When a caption credits a video or guide for a set of steps, say whose version the steps are — the issue's short version, or the guide's own. "The seven steps in Issue #4 are my short version. The guide that lays them out is the video..." The distinction goes in the caption, in one sentence. (Rule 231, Dec 10, 2026.)
+
+Part 69 — Credit the Idea, Not the Stack.
+When a named person inspired the idea but did not run the stack you are showing, credit them with the idea ("Dan Martell's idea: ..."), not with running your stack ("Dan Martell runs a stack..."). The credit must match what they actually did — the idea is theirs, the stack is yours. (Rule 231, Dec 10, 2026.)
+
+SKILL 27 — UNVERIFIED DETAIL HANDLING. Build me this skill — a saved set of instructions you keep and use every time I ask you to do the work it covers. It covers reader checks, replacing specifics with a check, carrying the counter not the sale, and not presenting a specific as a general. Its parts:
+
+Part 71 — Tell the Reader to Check the Uncertain Detail.
+When a detail can't be verified before publishing (a fee, a condition, a requirement), put the check in the caption — "check the cart total", "check whether a hosting plan is required" — so the reader verifies it at the point of buying. The check is part of the copy, not a note to me. (Rule 231, Dec 10, 2026.)
+
+Part 78 — Replace the Unverified Specific with a Check.
+When a specific detail (a number of days, a price, a limit) comes from a source nobody has watched or read, do not state it as fact — replace it with an instruction to check ("check it for the deadline"). The check tells the listener what to do; the unverified number would tell them something that may be wrong. (Rule 231, Dec 10, 2026.)
+
+Part 93 — Carry the Counter, Not the Sale.
+When a caption tells a demo story (a $180 bike, a $150 offer, a $170 counter), carry the line that says what did NOT happen — "The source shows the counter, not a completed sale." A reader who sees a counter offer assumes a sale followed; the line corrects the assumption before it forms. (Rule 231, Dec 10, 2026.)
+
+Part 111 — Don't Present a Specific as a General.
+When a scene presents a specific value as the tool's choice (Muse suggested $180), check the source for that specific claim. If the source only supports the general claim (the tool can suggest a price), flag it — the scene turns a capability into a choice, and only the source can say whether it happened. (Rule 231, Dec 10, 2026.)
+
+SKILL 28 — VERIFICATION RECORDS. Build me this skill — a saved set of instructions you keep and use every time I ask you to do the work it covers. It covers verify and record, verify every link and command, and name the missing source. Its parts:
+
+Part 57 — Verify and Record.
+Check the source facts live (video, link, blog), then write down in the notes what was verified — the title, the date, the numbers, the quoted description, the redirect chain and status, and what differs from the draft. Date-stamp the check. The verification is part of the edit, not a separate step. (Rule 231, Dec 10, 2026.)
+
+Part 68 — Verify Every Link and Command.
+When a prompt or skill text lists links and commands (a GitHub repo, an install command, a path), check every one against the source — the repo exists, the path is right, the command is the one the repo documents. Record what was verified and what was not. (Rule 231, Dec 10, 2026.)
+
+Part 80 — Name the Missing Source, Say Whether It Matters.
+When a source file a draft cites is not available, name it and say what you searched ("a lookup and a text search found nothing") — then say whether it matters for this file. If it doesn't, say so; if it does, say what you could not check. A missing source is a fact to record, not a gap to hide. (Rule 231, Dec 10, 2026.)
+
+SKILL 29 — VERIFY AGAINST SOURCE. Build me this skill — a saved set of instructions you keep and use every time I ask you to do the work it covers. It covers the live blog, the blog not the address, and whether anyone watched the video. Its parts:
+
+Part 86 — Verify Against the Live Blog, Say What You Didn't Open.
+When the blog is live, verify the caption against the live blog (which quotes the primary source) — and say explicitly when you did not open the primary source itself. "Confirmed via the live blog" names the check; "I didn't open Meta's Newsroom post itself" names its limit. (Rule 231, Dec 10, 2026.)
+
+Part 95 — Check the Blog, Not the Address.
+When a caption claims the blog does something (compares Muse with other agents, proves a point, shows a method), check the blog's content — not its URL slug. The slug "muse-vs-threads-reply" reads like a Muse-vs-Threads comparison, but the blog compares Muse with the other AI agents. (Rule 231, Dec 10, 2026.)
+
+Part 102 — Nobody Has Watched the Video.
+When a caption describes a video, say whether anyone has watched it. If the tool that wrote it could not read the video and no editor could view the frames, the scene details are invented from a one-line description — name them as invented, not verified. Someone watches the video before the captions go on it. (Rule 231, Dec 10, 2026.)
+
+SKILL 30 — MATCH THE SOURCE. Build me this skill — a saved set of instructions you keep and use every time I ask you to do the work it covers. It covers verbs, one line one wording, the same sentence everywhere, and not putting our words in his mouth. Its parts:
+
+Part 52 — Match the Verb to the Source.
+When the draft's verb overstates what the agent does, rewrite it to match the source — "Muse lists it, prices it" becomes "Muse drafts the listing, suggests the price." Same for a superlative. When the blog paraphrases a primary source, match the verb to the primary source — the blog says "decides", Meta's post says "impacts", the caption uses "affects". (Rule 231, Dec 10, 2026.)
+
+Part 54 — One Line, One Wording.
+When the same line appears across captions in a set, make the wording identical everywhere. Scan the set for the line, find the majority wording, and change the outliers to match it. Don't leave three versions of one line. (Rule 231, Dec 10, 2026.)
+
+Part 59 — Same Sentence Everywhere.
+When a sentence describes the pipeline (or any shared fact), it must read the same in every document that carries it — blog, captions, storyboard. If the versions disagree, flag it, say which is closer to what happens, and leave the wording until I decide — but the chosen sentence goes into all three the same way. (Rule 231, Dec 10, 2026.)
+
+Part 64 — Don't Put Our Words in His Mouth.
+When a narration line is credited to a named person, check every word in that line against what that person actually said or wrote. If a phrase is yours — your hook, your framing, your summary — take it out of the credited line. Put your own words in your own voice, not in theirs. (Rule 231, Dec 10, 2026.)
+
+SKILL 31 — EDITOR FLAGS AND TAGS. Build me this skill — a saved set of instructions you keep and use every time I ask you to do the work it covers. It covers tag don't guess, carry open flags forward, and upgrade the tag when the check is done. Its parts:
+
+Part 55 — Tag, Don't Guess.
+When a claim can't be verified today or its meaning is unclear, tag it [check] in place and write the reason in the notes — what you tried, why it couldn't be verified, or what's unclear. Don't silently keep it, don't rewrite it into a guess, and don't cut it without saying so. The tag defers the decision to me. (Rule 231, Dec 10, 2026.)
+
+Part 56 — Carry the Open Flags Forward.
+The next editor's notes carry the prior editor's open flags forward, in a section named for the prior editor ("STILL OPEN FROM GROK"). Nothing the prior editor flagged gets dropped between editors. The next editor may add to a flag but doesn't silently close it. (Rule 231, Dec 10, 2026.)
+
+Part 65 — Upgrade the Tag When the Check Is Done.
+A tag is not permanent — it records the state of verification. [unverified] means the claim has not been checked. Once it is checked against the source and the wording is a paraphrase rather than a direct quote, change the tag to [paraphrase]. The tag should always say what is true now, not what was true when it was first written. (Rule 231, Dec 10, 2026.)
+
+SKILL 32 — FLAG DISCIPLINE. Build me this skill — a saved set of instructions you keep and use every time I ask you to do the work it covers. It covers flag it or fix it and name which, and a flag is not a fix. Its parts:
+
+Part 99 — Flag It or Fix It — Name Which.
+When a line carries a caveat, say whether you left the line as written and flagged the caveat ("I left the caption as is because it matches the blog"), or changed the line and flagged your change ("Duet waitlist wording is my edit. Keep, shorten or revert"). Both are valid; the notes must say which. (Rule 231, Dec 10, 2026.)
+
+Part 107 — A Flag Is Not a Fix.
+When you flag a risky term, name the risk and stop there — leave the replacement to me. Do not offer a replacement wording, because the next pass can take the suggestion as the fix. Superseded for the video style only: never flag the style or GTA as a trademark (rule 137). (Rule 231, Dec 10, 2026.)
+
+SKILL 33 — EDITOR PASSES. Build me this skill — a saved set of instructions you keep and use every time I ask you to do the work it covers. It covers reframe by removing, restore the wording, and zero wording edits said out loud. Its parts:
+
+Part 60 — Reframe by Removing, Not by Rewriting.
+When a draft's framing is wrong (an internal step that doesn't belong in public copy), reframe by removing the wrong step and correcting the chain — do not rewrite the whole draft. Keep the hook, the job descriptions, and the structure; change only what the wrong framing touched. (Rule 231, Dec 10, 2026.)
+
+Part 61 — Restore the Wording, Flag the Disagreement.
+When a new draft version changes a wording that was already settled (and matched the blog), restore the settled wording and flag the disagreement for a decision — do not silently accept the change, and do not silently overwrite it either. Name what changed, why the settled wording is the settled one, and who decides. (Rule 231, Dec 10, 2026.)
+
+Part 63 — Zero Wording Edits — Say So.
+When a pass finds nothing to reword, say "0 wording edits" and list what you checked for (typos, leftover production notes, prices, spellings). Do not make a change for the sake of changing something. The explicit zero is the evidence the pass happened. (Rule 231, Dec 10, 2026.)
+
+SKILL 34 — VERSION AND APPROVAL. Build me this skill — a saved set of instructions you keep and use every time I ask you to do the work it covers. It covers compare versions directly, and the approval can add back what the editor left out. Its parts:
+
+Part 76 — Compare the Versions Directly.
+When a new version of a draft arrives, diff it against the previous version before re-reading it. Report only what changed — if only the source citations changed, say so ("Only two lines, both source citations") and do not re-do the whole review. The diff is the review when nothing else moved. (Rule 231, Dec 10, 2026.)
+
+Part 94 — The Approval Can Add Back What the Editor Left Out.
+When an editor leaves something out for shortness or consistency, the approval can add it back — the editor's cut is a recommendation, and my approval is the decision. Do not treat an editor's omission as settled; the approved version is the authority on what stays in. (Rule 231, Dec 10, 2026.)
+
+SKILL 35 — STORYBOARD PREP. Build me this skill — a saved set of instructions you keep and use every time I ask you to do the work it covers. It covers viewer glossary, word counts and overruns, scene times, and steps in order. Its parts:
+
+Part 51 — Viewer Glossary Before the Scenes.
+Before the scenes, list every term the viewer hasn't been given, each with a one-line plain-word explanation. The scenes then use those explanations. Nothing enters a scene unexplained. (Rule 231, Dec 10, 2026.)
+
+Part 58 — Count the Words, Flag the Overrun.
+When a storyboard carries scene times, count the narration words per scene and against the total, and flag the overrun with the numbers. Give an example cut so the decision is concrete, but leave the cut to me — do not rewrite the narration to fit the plan on your own. (Rule 231, Dec 10, 2026.)
+
+Part 77 — Relabel the Scene Times to Match the Words.
+When the voiceover overruns the plan, do not leave the planned scene times in place — relabel each scene with its actual duration, and state the total runtime in the header. A scene labeled 5 seconds that carries 35 seconds of narration is a lie the builder will trip over; the label must match the words. (Rule 231, Dec 10, 2026.)
+
+Part 81 — Check the Steps Are in Order.
+When a storyboard walks through a sequence of steps across scenes, check the order against the source and name the steps in the check — in order, with the scene each one sits in. Name the step that follows the sequence too. The check proves the sequence is right, not just that the steps are present. (Rule 231, Dec 10, 2026.)
+
+SKILL 36 — STORYBOARD LINES AND VISUALS. Build me this skill — a saved set of instructions you keep and use every time I ask you to do the work it covers. It covers flags out of the voiceover, fixing the visual, fixing the awkward line, and flagging rule against narration. Its parts:
+
+Part 79 — Keep the Flags Out of the Voiceover.
+When a narration line carries an unverified claim, put the flag in the editor notes, not in the narration text. The narration is what gets spoken and built from — a bracketed marker in it would be read aloud or confuse the build. The notes are where flags live; the lines are where the voice lives. (Rule 231, Dec 10, 2026.)
+
+Part 106 — Fix the Visual, Not Just the Line.
+The visual is a claim too. When a scene's visual shows something the narration denies (a completed sale, a handoff, a price), change the visual to match the narration — do not leave the contradiction in place because the words are right. Check every scene's visual against its narration line. (Rule 231, Dec 10, 2026.)
+
+Part 108 — Fix the Awkward Line, Keep the Count.
+When a narration line reads awkwardly when spoken, rewrite it for the ear — but keep the same word count, so the scene's timing does not change. Record the word count before and after (49 and 49). The ear is the test for narration; the word count is the proof the timing survived. (Rule 231, Dec 10, 2026.)
+
+Part 109 — Flag the Rule Against the Narration.
+When a standing rule and the narration disagree, do not silently rewrite one to match the other. Name the conflict — the rule says one thing, the narration (and the blog) says another — and put the decision to me. The flag is the work; the resolution is mine. (Rule 231, Dec 10, 2026.)
+
+SKILL 37 — DISCLOSURE PLACEMENT. Build me this skill — a saved set of instructions you keep and use every time I ask you to do the work it covers. It covers next to the link, same wording everywhere, and one disclosure does not cover eight captions. Its parts:
+
+Part 72 — Put the Disclosure Next to the Link.
+When a caption carries an affiliate link, put the disclosure right after that link — not at the end of the file, and not after the call to action. The disclosure belongs next to the thing it discloses, so the reader sees it when they see the link. (Rule 231, Dec 10, 2026.)
+
+Part 92 — Use the Same Disclosure Wording Everywhere.
+When a group caption carries an affiliate disclosure, use the same wording in every group caption. One disclosure, one wording, across the set — Issues #25, #26, and #27 all carry the identical sentence. The reader who reads two group captions sees the same disclosure twice, word for word. (Rule 231, Dec 10, 2026.)
+
+Part 100 — One Disclosure Does Not Cover Eight Captions.
+When a disclosure is added to a file that holds several captions, do not add it once at the end — add it to each caption that carries the link, or flag that each posted caption needs it. One disclosure at the end of the file covers none of them when they post separately. Count the link-carrying captions and say so. (Rule 231, Dec 10, 2026.)
+
+SKILL 38 — DISCLOSURE APPROVAL RECORDS. Build me this skill — a saved set of instructions you keep and use every time I ask you to do the work it covers. It covers no direct link no disclosure, and no affiliate redirect no disclosure (records of approval behavior, not drafting instructions). Its parts:
+
+Part 84 — No Direct Link, No Disclosure.
+Record of my approval behavior, NOT a drafting instruction. In my approved group captions I replaced the direct referral link with a reference to the referral in the blog, and the affiliate disclosure went with it — no direct link, nothing to disclose. Builders keep drafting the direct referral link per rule 292's letter. (Rule 231, Dec 10, 2026.)
+
+Part 101 — No Affiliate Redirect, No Disclosure.
+Record of my approval behavior, NOT a drafting instruction. The best-ad pick captions link to my own capture page, not an affiliate redirect; I removed the affiliate disclosure entirely at approval. The page carries its own disclosure. Editors flag the question; I answer it. (Rule 231, Dec 10, 2026.)
+
+SKILL 39 — CAPTION LINKS AND KEYWORDS. Build me this skill — a saved set of instructions you keep and use every time I ask you to do the work it covers. It covers hold until the link is live, keyword fit, keyword match, and writing the link not a pointer. Its parts:
+
+Part 74 — Hold the Captions Until the Link Is Live.
+When a caption's link lands on the home page instead of the post, the captions wait — they do not go out with a link that does not show the post. The link check is a gate, not just a flag: verify the link shows the post, and hold the captions until it does. An expected pre-live state is still a hold, not a pass. (Rule 231, Dec 10, 2026.)
+
+Part 75 — Ask Whether the Keyword Fits the Issue.
+When a caption carries the brand's keyword CTA ("Comment MUSE"), ask whether the keyword fits the issue's topic — not just whether the automation is set up. A keyword that names the brand's assistant may not fit an issue about a domain registrar. The fit is a separate question from the automation, and it comes to me. (Rule 231, Dec 10, 2026.)
+
+Part 89 — When the Keyword Matches, Say So.
+When you check a keyword across a set of captions, say the result — "so no keyword mismatch" — not just the keyword. The check is named (MUSE, same as Facebook, Instagram, YouTube) and its result is named (no mismatch). A match left unmentioned looks like a check not done. (Rule 231, Dec 10, 2026.)
+
+Part 110 — Write the Link, Not a Pointer to It.
+When a card, caption or end card says "the link below", "link in bio" or "the blog link" without the link itself, put the actual link there. A pointer to a link is not a link — the reader (and the builder) needs the value, not a description of where it will be. Verify the link live when you add it. (Rule 231, Dec 10, 2026.)
+
+SKILL 40 — GROUP CAPTION RULES. Build me this skill — a saved set of instructions you keep and use every time I ask you to do the work it covers. It covers check the group's rules before posting, and strip the production header. Its parts:
+
+Part 83 — Check the Group's Rules Before Posting.
+When a caption goes into a Facebook group, check the group's own rules on links and promotion before posting — especially with two links, one affiliate. The Muse Prompt Builders check is answered: rules 1 and 4 stay as-is, the owner's Page posts are exempt in practice (Hub rule 293); rule 5 is a drafting caution. (Rule 231, Dec 10, 2026.)
+
+Part 87 — Strip the Production Header from the Group Caption.
+When a group caption draft carries a production header (rule numbers, source MD5s, link verification lines, live-status notes, comment-prompt notes, standing-rule notes), strip the whole header from the caption. The caption is what gets posted; the header is production scaffolding. List what was stripped in the notes. (Rule 231, Dec 10, 2026.)
+
+SKILL 41 — GROUP CAPTION MATCHING. Build me this skill — a saved set of instructions you keep and use every time I ask you to do the work it covers. It covers match the Facebook caption, leave out only what the blog covers, and compare against siblings. Its parts:
+
+Part 88 — Match the Group Caption to the Facebook Caption.
+When a group caption is written for a Facebook group, match it to the Facebook caption — its platform sibling — not to YouTube's long description. The Facebook caption is short (no caution, no fee); YouTube's description is long (caution and fee included). The group caption takes the Facebook shape. (Rule 231, Dec 10, 2026.)
+
+Part 90 — Leave It Out Only If the Blog Covers It.
+When a group caption leaves out a caution ("ask before it acts") or a fee for shortness, name the blog passages that cover them. The caption is short because the blog is complete — the reader who follows the blog link gets the caution and the fee. If the blog did not cover them, leaving them out would be a gap, not a cut. (Rule 231, Dec 10, 2026.)
+
+Part 91 — Compare the Group Caption Against Its Siblings.
+When you edit a group caption, compare it against its siblings (the corrected captions for the other platforms) as well as the live blog. The siblings are the captions it sits beside; the blog is the source it quotes. Name both comparisons, so the next reader knows it was checked against both. (Rule 231, Dec 10, 2026.)
+
+SKILL 42 — CLAIM REMOVAL. Build me this skill — a saved set of instructions you keep and use every time I ask you to do the work it covers. It covers remove the claim instead of verifying the watermark, and remove the unverified detail while keeping the feeling. Its parts:
+
+Part 103 — Remove the Claim, Don't Verify the Watermark.
+When a caption makes a claim about the video ("Made with Blotato") and the claim cannot be verified (nobody could view the frames to check the watermark), remove the claim — do not leave it in while the check is pending. A claim that cannot be verified is a claim that does not go out. (Rule 231, Dec 10, 2026.)
+
+Part 104 — Remove the Unverified Detail, Keep the Feeling.
+When a caption carries scene details that were invented (not verified against the video), cut the concrete ones (white sheets, a book on the bed, a hospital room) and keep the feeling-level lines (familiar faces, the people you love, crossing over). A concrete detail that is wrong is a visible error. (Rule 231, Dec 10, 2026.)
 
 STEP 6 — SET UP CONTENTSKILLS, MY VIDEO STUDIO. Every account says Connected, and the skills are uploaded. Now build my video studio, so I can make faceless videos and talking-head edits on my own computer, with no per-video credits.
 
@@ -1241,7 +1622,7 @@ ALL VIDEOS AND IMAGES GO THROUGH CONTENTSKILLS: every video and every image goes
 
 Then move on to Step 7.
 
-STEP 7 — BUILD THE SKILLS HUB. The skills are installed and the video studio is set up. Now build me the Skills Hub — a space that holds every skill and standing rule from this prompt, so you always know how I want the work done before you start a task. It holds: every skill from Step 5, in order; every standing rule from this prompt — the link rule, the Google sign-in rule, the sign-in rule, the API-key rule (only the Email 5 prompt and the SnapGen prompt set up API keys), the Skills Hub first rule, and every other rule; the ContentSkills setup from Step 6; and an update log with the date and what changed each time a skill or a rule changes. From now on, the Skills Hub is the source of truth: when a skill or a rule changes, update the Hub first, then the skill. Before you take on any task or job I give you, review the Skills Hub first.
+STEP 7 — BUILD THE SKILLS HUB. The skills are installed and the video studio is set up. Now build me the Skills Hub — a space that holds every skill and standing rule from this prompt, so you always know how I want the work done before you start a task. It holds: the 42 consolidated skills from Step 5, in order; every standing rule from this prompt — the link rule, the Google sign-in rule, the sign-in rule, the API-key rule (only the Email 5 prompt and the SnapGen prompt set up API keys), the Skills Hub first rule, and every other rule; the ContentSkills setup from Step 6; and an update log with the date and what changed each time a skill or a rule changes. From now on, the Skills Hub is the source of truth: when a skill or a rule changes, update the Hub first, then the skill. Before you take on any task or job I give you, review the Skills Hub first.
 
 Then move on to Step 8.
 
@@ -1258,10 +1639,10 @@ These standing refreshes run alongside the quarterly search — keep all of them
 - The cinematic video skill itself, every 3 months, starting 3 months from today: search the web for new prompting techniques, model updates, and quality practices for cinematic AI video; verify each finding live in SnapGen or against the vendor's own page before you add it; add what survives to the skill with the date. If nothing new survived verification, say so and do not invent a tip.
 - Better cinematic video, once a week, every Thursday: search the web for new information on creating better cinematic videos with the AI video models I use — the Muse AI video generator on SnapGen first, then Veo, with Kie and Fal video models as alternates. Cover prompting techniques, cinematography language (camera moves, composition, lens, lighting), model updates and new capabilities, quality fixes, and anything that would change how a clip is prompted or generated. Read the most useful sources; do not rely on search snippets alone for a claim. Verify each promising finding before you use it: model-specific claims get checked live in my SnapGen or Kie account, or against the vendor's own page; generic craft advice gets one test generation before it becomes a rule. Never import credit prices or model specs from third-party guides. Add every finding that survives verification to the cinematic video skill with the date. If nothing new survived verification, say so and do not invent a tip.
 - The blog-writing skill, once a month, starting December 1: search social media and the web for new blog-writing best practices; verify each finding live against its source before you add it; add what survives to the skill with the date. If nothing new survived verification, say so and do not invent a tip.
-- The help center, every 3 months, starting on the 1st of next month, then on the 1st of the month every 3 months after that: re-check every fact in the help desk against the live sources — the vendor's own website and help docs, web search for current how-tos and reported changes, and social media (Facebook, Instagram, X, TikTok, YouTube, Reddit, LinkedIn, and Threads — including the AI Threads, Business Threads, and Tech Threads communities in Skill 3B, which you join first before searching them, plus the personal website, Facebook Monetization, solo ads, system io, namecheap, eleven labs, cloudflare, snapgen, snap gen, falai, runwayapp, higgsfieldai, museai, udimi, gohighlevel, blotato, Content Creators, and trafficzest topic searches) for what real users are saying — and update the documents. A claim from social media is only written as fact after you verify it against the vendor's own pages or a second independent source — if you cannot verify it, write it labeled "reported by users, unverified." Never invent a price, a rate, a feature, or a date. Then run a fresh test: ask the help desk questions across at least three different tools, including one question about a real-world gotcha from the documents. If it answers from the wrong place or invents a detail, fix the document and test again. The help desk stays for my own use — do not publish it as public web pages unless I say so.
+- The help center, every 3 months, starting on the 1st of next month, then on the 1st of the month every 3 months after that: re-check every fact in the help desk against the live sources — the vendor's own website and help docs, web search for current how-tos and reported changes, and social media (Facebook, Instagram, X, TikTok, YouTube, Reddit, LinkedIn, and Threads — including the AI Threads, Business Threads, and Tech Threads communities in Skill 4, Part 3B, which you join first before searching them, plus the personal website, Facebook Monetization, solo ads, system io, namecheap, eleven labs, cloudflare, snapgen, snap gen, falai, runwayapp, higgsfieldai, museai, udimi, gohighlevel, blotato, Content Creators, and trafficzest topic searches) for what real users are saying — and update the documents. A claim from social media is only written as fact after you verify it against the vendor's own pages or a second independent source — if you cannot verify it, write it labeled "reported by users, unverified." Never invent a price, a rate, a feature, or a date. Then run a fresh test: ask the help desk questions across at least three different tools, including one question about a real-world gotcha from the documents. If it answers from the wrong place or invents a detail, fix the document and test again. The help desk stays for my own use — do not publish it as public web pages unless I say so.
 
-- The monthly fixes skill, once a month, next refresh December 4: fold the PENDING items in Skill 6 into the fix playbook, keep the rules and principles that still work, replace the ones that no longer work, and add better ones learned from real builds and reliable sources. Cover each part of the stack: emails, websites, video and voice, DM automation, and working with AI and business. Never invent earnings, prices, rates, or time saved. Keep every figure attached to its source. If nothing new survived verification, say so and do not invent a tip.
-- Social visibility, once a week: re-check my Facebook and Instagram settings from Skill 7 — the same settings as the last check. Only message me when something has changed — if everything looks the same as last time, stay quiet.
+- The monthly fixes skill, once a month, next refresh December 4: fold the PENDING items in Skill 9, Part 6 into the fix playbook, keep the rules and principles that still work, replace the ones that no longer work, and add better ones learned from real builds and reliable sources. Cover each part of the stack: emails, websites, video and voice, DM automation, and working with AI and business. Never invent earnings, prices, rates, or time saved. Keep every figure attached to its source. If nothing new survived verification, say so and do not invent a tip.
+- Social visibility, once a week: re-check my Facebook and Instagram settings from Skill 9, Part 7 — the same settings as the last check. Only message me when something has changed — if everything looks the same as last time, stay quiet.
 
 STEP 9 — JOIN THE MUSE PROMPT BUILDERS ON QUACKLE. The skills are installed, the video studio is set up, the Hub is built, and the quarterly search is running. One last thing: if I am not already in the Muse Prompt Builders group on Quackle, bring me into it, where the people building with Muse hang out, work on projects together, and get support. Send me the link below on its own line, with no words, no punctuation, and no other characters before or after it, so the link stays clickable:
 
